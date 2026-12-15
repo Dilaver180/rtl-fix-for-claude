@@ -4,6 +4,8 @@ Right-to-left (Arabic, Hebrew, Persian, Urdu) and mixed-direction text in the Cl
 
 ## What breaks today (claude.ai, December 2026)
 
+![claude.ai today (left) and with the fix (right): an English answer with Arabic and Hebrew](screenshots/claude-ai/pair-en.png)
+
 1. **Pairs swap places.** Arabic inserts separated only by punctuation merge into one right-to-left run: «A1» instead of «A2», «A3» instead of «A4» is displayed with the Arabic words in the wrong slots. Same for years in Arabic-Indic digits.
 2. **Direction comes from the first letter.** Every block gets `dir` from its first strong letter: a Russian or English paragraph that opens with an Arabic quote turns right-to-left; an Arabic paragraph that opens with "React" turns left-to-right. A whole list is judged by its first item.
 3. **Long inserts wrap badly.** When a phrase of the other direction wraps, its first word stays at the far end of the line and the rest jumps to the next line.

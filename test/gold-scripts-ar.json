@@ -1,0 +1,26 @@
+[
+ {
+  "id": "he-10",
+  "dir": "rtl",
+  "units": [{ "text": "клавиатура (ж. р., мн. ч. מקלדות)", "dir": "ltr" }],
+  "uncertain": false,
+  "why": "For a reader with an Arabic interface a dictionary line is right to left (a design decision). The Russian translation with a parenthesis is one insert; the Hebrew word in the parenthesis stays inside it.",
+  "same_as_ru": false
+ },
+ {
+  "id": "fa-10",
+  "dir": "rtl",
+  "units": [{ "text": "программирование (букв. «написание программ»)", "dir": "ltr" }],
+  "uncertain": false,
+  "why": "For a reader with an Arabic interface a dictionary line is right to left (a design decision). The Russian translation with an explanation in parentheses is one insert.",
+  "same_as_ru": false
+ },
+ {
+  "id": "ur-07",
+  "dir": "rtl",
+  "units": [{ "text": "книга (ж. р., мн. ч. کتابیں)", "dir": "ltr" }],
+  "uncertain": false,
+  "why": "For a reader with an Arabic interface a dictionary line is right to left (a design decision). The Russian translation with a parenthesis is one insert; the Urdu form in the parenthesis stays inside it.",
+  "same_as_ru": false
+ }
+]

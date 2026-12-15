@@ -1,0 +1,98 @@
+{
+ "when": "2026-12-12T21:03:18.484Z",
+ "mini_chat": [
+  {
+   "file": "mini-chat-ru-360.png",
+   "inserts_as_blocks": 50,
+   "invisible_in_copy": 0,
+   "overflowing": 0,
+   "console_errors": []
+  },
+  {
+   "file": "mini-chat-ru-520.png",
+   "inserts_as_blocks": 50,
+   "invisible_in_copy": 0,
+   "overflowing": 0,
+   "console_errors": []
+  },
+  {
+   "file": "mini-chat-ru-720.png",
+   "inserts_as_blocks": 50,
+   "invisible_in_copy": 0,
+   "overflowing": 0,
+   "console_errors": []
+  },
+  {
+   "file": "mini-chat-ar-360.png",
+   "inserts_as_blocks": 60,
+   "invisible_in_copy": 0,
+   "overflowing": 0,
+   "console_errors": []
+  },
+  {
+   "file": "mini-chat-ar-520.png",
+   "inserts_as_blocks": 60,
+   "invisible_in_copy": 0,
+   "overflowing": 0,
+   "console_errors": []
+  },
+  {
+   "file": "mini-chat-ar-720.png",
+   "inserts_as_blocks": 60,
+   "invisible_in_copy": 0,
+   "overflowing": 0,
+   "console_errors": []
+  },
+  {
+   "file": "mini-chat-ar-rtl-page-360.png",
+   "inserts_as_blocks": 60,
+   "invisible_in_copy": 0,
+   "overflowing": 0,
+   "console_errors": []
+  },
+  {
+   "file": "mini-chat-ar-rtl-page-520.png",
+   "inserts_as_blocks": 60,
+   "invisible_in_copy": 0,
+   "overflowing": 0,
+   "console_errors": []
+  },
+  {
+   "file": "mini-chat-ar-rtl-page-720.png",
+   "inserts_as_blocks": 60,
+   "invisible_in_copy": 0,
+   "overflowing": 0,
+   "console_errors": []
+  }
+ ],
+ "showcase": [
+  {
+   "file": "bench-ru-1100.png",
+   "cases": 14,
+   "fix_correct": "13/13",
+   "first_letter_differs": 8,
+   "console_errors": []
+  },
+  {
+   "file": "bench-ru-640.png",
+   "cases": 14,
+   "fix_correct": "13/13",
+   "first_letter_differs": 9,
+   "console_errors": []
+  },
+  {
+   "file": "bench-ar-1100.png",
+   "cases": 14,
+   "fix_correct": "13/13",
+   "first_letter_differs": 8,
+   "console_errors": []
+  },
+  {
+   "file": "bench-ar-640.png",
+   "cases": 14,
+   "fix_correct": "13/13",
+   "first_letter_differs": 9,
+   "console_errors": []
+  }
+ ]
+}

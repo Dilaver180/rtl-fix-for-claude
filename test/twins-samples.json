@@ -1,0 +1,338 @@
+[
+  {
+    "id": "tw-ar-01a",
+    "pair": "tw-ar-01b",
+    "category": "twins",
+    "text": "Vue أم React؟ كلاهما مناسب لمشروعك، لكن React أوسع انتشارًا.",
+    "note": "Variant «a» (the script's own marks). A question mark immediately after a Latin word, then Arabic text; the line begins with Latin (the first strong letter is Latin). Plus a comma after an Arabic word before a Latin name."
+  },
+  {
+    "id": "tw-ar-01b",
+    "pair": "tw-ar-01a",
+    "category": "twins",
+    "text": "Vue أم React? كلاهما مناسب لمشروعك, لكن React أوسع انتشارًا.",
+    "note": "Variant «b» (Latin marks). A question mark immediately after a Latin word, then Arabic text; the line begins with Latin (the first strong letter is Latin). Plus a comma after an Arabic word before a Latin name."
+  },
+  {
+    "id": "tw-ar-02a",
+    "pair": "tw-ar-02b",
+    "category": "twins",
+    "text": "جربت الحل من الوثائق، لكن هل المشكلة في useEffect أم في useState؟",
+    "note": "Variant «a» (the script's own marks). A question mark at the end of the line immediately after a Latin identifier; a comma after an Arabic word."
+  },
+  {
+    "id": "tw-ar-02b",
+    "pair": "tw-ar-02a",
+    "category": "twins",
+    "text": "جربت الحل من الوثائق, لكن هل المشكلة في useEffect أم في useState?",
+    "note": "Variant «b» (Latin marks). A question mark at the end of the line immediately after a Latin identifier; a comma after an Arabic word."
+  },
+  {
+    "id": "tw-ar-03a",
+    "pair": "tw-ar-03b",
+    "category": "twins",
+    "text": "يمكنك استخدام Django، Flask أو FastAPI؛ الثلاثة مكتوبة بلغة Python.",
+    "note": "Variant «a» (the script's own marks). A comma between two Latin words inside an Arabic phrase; a semicolon immediately after a Latin word before Arabic; a period at the end after a Latin word (the same in both)."
+  },
+  {
+    "id": "tw-ar-03b",
+    "pair": "tw-ar-03a",
+    "category": "twins",
+    "text": "يمكنك استخدام Django, Flask أو FastAPI; الثلاثة مكتوبة بلغة Python.",
+    "note": "Variant «b» (Latin marks). A comma between two Latin words inside an Arabic phrase; a semicolon immediately after a Latin word before Arabic; a period at the end after a Latin word (the same in both)."
+  },
+  {
+    "id": "tw-ar-04a",
+    "pair": "tw-ar-04b",
+    "category": "twins",
+    "text": "افتح الملف settings.json، ثم أضف السطر \"direction\": \"rtl\"؛ وأعد تشغيل VS Code.",
+    "note": "Variant «a» (the script's own marks). A comma immediately after a file name with a dot inside; a semicolon immediately after the closing straight quote of Latin code; the end of the line is a Latin name with a period."
+  },
+  {
+    "id": "tw-ar-04b",
+    "pair": "tw-ar-04a",
+    "category": "twins",
+    "text": "افتح الملف settings.json, ثم أضف السطر \"direction\": \"rtl\"; وأعد تشغيل VS Code.",
+    "note": "Variant «b» (Latin marks). A comma immediately after a file name with a dot inside; a semicolon immediately after the closing straight quote of Latin code; the end of the line is a Latin name with a period."
+  },
+  {
+    "id": "tw-ar-05a",
+    "pair": "tw-ar-05b",
+    "category": "twins",
+    "text": "يدعم الـ API أربع طرق (GET، POST، PUT، DELETE)؛ أما PATCH فغير مدعومة بعد.",
+    "note": "Variant «a» (the script's own marks). Commas between Latin words inside parentheses in an Arabic phrase; a semicolon immediately after the closing parenthesis."
+  },
+  {
+    "id": "tw-ar-05b",
+    "pair": "tw-ar-05a",
+    "category": "twins",
+    "text": "يدعم الـ API أربع طرق (GET, POST, PUT, DELETE); أما PATCH فغير مدعومة بعد.",
+    "note": "Variant «b» (Latin marks). Commas between Latin words inside parentheses in an Arabic phrase; a semicolon immediately after the closing parenthesis."
+  },
+  {
+    "id": "tw-ar-06a",
+    "pair": "tw-ar-06b",
+    "category": "twins",
+    "text": "الخطأ في السطر 42 من main.py؛ هل قمت بتثبيت requests، أم نسيت تفعيل البيئة الافتراضية (venv)؟",
+    "note": "Variant «a» (the script's own marks). A semicolon after a file name next to a number; a comma immediately after a Latin word; a question mark at the end of the line immediately after a parenthesis containing Latin."
+  },
+  {
+    "id": "tw-ar-06b",
+    "pair": "tw-ar-06a",
+    "category": "twins",
+    "text": "الخطأ في السطر 42 من main.py; هل قمت بتثبيت requests, أم نسيت تفعيل البيئة الافتراضية (venv)?",
+    "note": "Variant «b» (Latin marks). A semicolon after a file name next to a number; a comma immediately after a Latin word; a question mark at the end of the line immediately after a parenthesis containing Latin."
+  },
+  {
+    "id": "tw-fa-01a",
+    "pair": "tw-fa-01b",
+    "category": "twins",
+    "text": "Next.js، Remix یا Astro؟ برای این پروژه Next.js را پیشنهاد می‌کنم؛ چون به SSR نیاز دارید.",
+    "note": "Variant «a» (the script's own marks). The line begins with a list of Latin names: a comma between them, a question mark immediately after a Latin word before Persian; a semicolon after a Persian verb with a half-space (ZWNJ)."
+  },
+  {
+    "id": "tw-fa-01b",
+    "pair": "tw-fa-01a",
+    "category": "twins",
+    "text": "Next.js, Remix یا Astro? برای این پروژه Next.js را پیشنهاد می‌کنم; چون به SSR نیاز دارید.",
+    "note": "Variant «b» (Latin marks). The line begins with a list of Latin names: a comma between them, a question mark immediately after a Latin word before Persian; a semicolon after a Persian verb with a half-space (ZWNJ)."
+  },
+  {
+    "id": "tw-fa-02a",
+    "pair": "tw-fa-02b",
+    "category": "twins",
+    "text": "پیام خطا «Permission denied» است؛ یعنی به پوشه‌ی logs دسترسی ندارید.",
+    "note": "Variant «a» (the script's own marks). A Latin phrase in quotes between Persian words: in «a» guillemets (mirrored marks), in «b» straight quotes (not mirrored); a semicolon after a Persian word."
+  },
+  {
+    "id": "tw-fa-02b",
+    "pair": "tw-fa-02a",
+    "category": "twins",
+    "text": "پیام خطا \"Permission denied\" است; یعنی به پوشه‌ی logs دسترسی ندارید.",
+    "note": "Variant «b» (Latin marks). A Latin phrase in quotes between Persian words: in «a» guillemets (mirrored marks), in «b» straight quotes (not mirrored); a semicolon after a Persian word."
+  },
+  {
+    "id": "tw-fa-03a",
+    "pair": "tw-fa-03b",
+    "category": "twins",
+    "text": "ببخشید، منظورتان فایل tsconfig.json است یا «jsconfig.json»؟",
+    "note": "Variant «a» (the script's own marks). A question mark at the end of the line immediately after the closing quote around a Latin file name; a comma after the first word."
+  },
+  {
+    "id": "tw-fa-03b",
+    "pair": "tw-fa-03a",
+    "category": "twins",
+    "text": "ببخشید, منظورتان فایل tsconfig.json است یا \"jsconfig.json\"?",
+    "note": "Variant «b» (Latin marks). A question mark at the end of the line immediately after the closing quote around a Latin file name; a comma after the first word."
+  },
+  {
+    "id": "tw-ur-01a",
+    "pair": "tw-ur-01b",
+    "category": "twins",
+    "text": "آپ Python میں venv استعمال کریں، یا Conda؛ دونوں ٹھیک ہیں۔",
+    "note": "Variant «a» (the script's own marks). A semicolon immediately after a Latin word before Urdu text; an Urdu full stop (in «b» a Latin one) at the end of the line; a comma after an Urdu word."
+  },
+  {
+    "id": "tw-ur-01b",
+    "pair": "tw-ur-01a",
+    "category": "twins",
+    "text": "آپ Python میں venv استعمال کریں, یا Conda; دونوں ٹھیک ہیں.",
+    "note": "Variant «b» (Latin marks). A semicolon immediately after a Latin word before Urdu text; an Urdu full stop (in «b» a Latin one) at the end of the line; a comma after an Urdu word."
+  },
+  {
+    "id": "tw-ur-02a",
+    "pair": "tw-ur-02b",
+    "category": "twins",
+    "text": "کیا آپ نے پہلے npm install چلایا، یا سیدھا npm start؟",
+    "note": "Variant «a» (the script's own marks). A question mark at the end of the line immediately after a Latin command; a comma after an Urdu word that immediately follows a Latin command."
+  },
+  {
+    "id": "tw-ur-02b",
+    "pair": "tw-ur-02a",
+    "category": "twins",
+    "text": "کیا آپ نے پہلے npm install چلایا, یا سیدھا npm start?",
+    "note": "Variant «b» (Latin marks). A question mark at the end of the line immediately after a Latin command; a comma after an Urdu word that immediately follows a Latin command."
+  },
+  {
+    "id": "tw-ur-03a",
+    "pair": "tw-ur-03b",
+    "category": "twins",
+    "text": "سیٹنگز فائل کا نام config.yaml ہونا چاہیے، نہ کہ config.yml۔ نام بدل کر دوبارہ چلائیں۔",
+    "note": "Variant «a» (the script's own marks). A sentence-ending period immediately after a Latin file name in the middle of a paragraph (in «b» the Latin period merges with the name: «config.yml.»), then Urdu text; a second period at the end of the line."
+  },
+  {
+    "id": "tw-ur-03b",
+    "pair": "tw-ur-03a",
+    "category": "twins",
+    "text": "سیٹنگز فائل کا نام config.yaml ہونا چاہیے, نہ کہ config.yml. نام بدل کر دوبارہ چلائیں.",
+    "note": "Variant «b» (Latin marks). A sentence-ending period immediately after a Latin file name in the middle of a paragraph (in «b» the Latin period merges with the name: «config.yml.»), then Urdu text; a second period at the end of the line."
+  },
+  {
+    "id": "tw-he-01a",
+    "pair": "tw-he-01b",
+    "category": "twins",
+    "text": "שלחתי את הדו״ח ל־QA, והם מצאו באג רק ב־Safari 17.",
+    "note": "Variant «a» (the script's own marks). Gershayim inside an abbreviation (in «b» a straight quote with no pair); a maqaf between a Hebrew prefix and a Latin word (in «b» a hyphen-minus), a second time before a Latin word with a number."
+  },
+  {
+    "id": "tw-he-01b",
+    "pair": "tw-he-01a",
+    "category": "twins",
+    "text": "שלחתי את הדו\"ח ל-QA, והם מצאו באג רק ב-Safari 17.",
+    "note": "Variant «b» (Latin marks). Gershayim inside an abbreviation (in «b» a straight quote with no pair); a maqaf between a Hebrew prefix and a Latin word (in «b» a hyphen-minus), a second time before a Latin word with a number."
+  },
+  {
+    "id": "tw-he-02a",
+    "pair": "tw-he-02b",
+    "category": "twins",
+    "text": "צריך להתקין קודם את התלויות (React, Vite, Vitest וכו׳) ורק אז להריץ את הבדיקות.",
+    "note": "Variant «a» (the script's own marks). A geresh at the end of the abbreviation «etc.» right before the closing parenthesis, after a Latin list in parentheses (in «b» an apostrophe that looks like a closing quote)."
+  },
+  {
+    "id": "tw-he-02b",
+    "pair": "tw-he-02a",
+    "category": "twins",
+    "text": "צריך להתקין קודם את התלויות (React, Vite, Vitest וכו') ורק אז להריץ את הבדיקות.",
+    "note": "Variant «b» (Latin marks). A geresh at the end of the abbreviation «etc.» right before the closing parenthesis, after a Latin list in parentheses (in «b» an apostrophe that looks like a closing quote)."
+  },
+  {
+    "id": "tw-he-03a",
+    "pair": "tw-he-03b",
+    "category": "twins",
+    "text": "המנוי ל־Premium עולה 79 ש״ח לחודש, כולל מע״מ.",
+    "note": "Variant «a» (the script's own marks). Gershayim in an abbreviation right after a number and one more abbreviation at the end of the line (in «b» two straight quotes in the line may be mistaken for a pair of quotes around a piece of text); a maqaf before a Latin word."
+  },
+  {
+    "id": "tw-he-03b",
+    "pair": "tw-he-03a",
+    "category": "twins",
+    "text": "המנוי ל-Premium עולה 79 ש\"ח לחודש, כולל מע\"מ.",
+    "note": "Variant «b» (Latin marks). Gershayim in an abbreviation right after a number and one more abbreviation at the end of the line (in «b» two straight quotes in the line may be mistaken for a pair of quotes around a piece of text); a maqaf before a Latin word."
+  },
+  {
+    "id": "tw-ru-01a",
+    "pair": "tw-ru-01b",
+    "category": "twins",
+    "text": "Друг написал мне «كيف حالك؟», а я не знаю, что ответить.",
+    "note": "Variant «a» (the script's own marks). A question mark at the end of an Arabic quotation inside Russian guillemets, immediately followed by a comma and Russian text."
+  },
+  {
+    "id": "tw-ru-01b",
+    "pair": "tw-ru-01a",
+    "category": "twins",
+    "text": "Друг написал мне «كيف حالك?», а я не знаю, что ответить.",
+    "note": "Variant «b» (Latin marks). A question mark at the end of an Arabic quotation inside Russian guillemets, immediately followed by a comma and Russian text."
+  },
+  {
+    "id": "tw-ru-02a",
+    "pair": "tw-ru-02b",
+    "category": "twins",
+    "text": "Корень этого слова — كتب؛ от него же образованы كاتب и مكتبة.",
+    "note": "Variant «a» (the script's own marks). A semicolon immediately after an Arabic word at the boundary with Russian text; the Russian phrase ends with an Arabic word and a period."
+  },
+  {
+    "id": "tw-ru-02b",
+    "pair": "tw-ru-02a",
+    "category": "twins",
+    "text": "Корень этого слова — كتب; от него же образованы كاتب и مكتبة.",
+    "note": "Variant «b» (Latin marks). A semicolon immediately after an Arabic word at the boundary with Russian text; the Russian phrase ends with an Arabic word and a period."
+  },
+  {
+    "id": "tw-ru-03a",
+    "pair": "tw-ru-03b",
+    "category": "twins",
+    "text": "The user typed \"هل يمكنك المساعدة؟\" and the reply came back in English.",
+    "note": "Variant «a» (the script's own marks). An English phrase: a question mark at the end of an Arabic quotation right before the closing straight quote."
+  },
+  {
+    "id": "tw-ru-03b",
+    "pair": "tw-ru-03a",
+    "category": "twins",
+    "text": "The user typed \"هل يمكنك المساعدة?\" and the reply came back in English.",
+    "note": "Variant «b» (Latin marks). An English phrase: a question mark at the end of an Arabic quotation right before the closing straight quote."
+  },
+  {
+    "id": "tw-ru-04a",
+    "pair": "tw-ru-04b",
+    "category": "twins",
+    "text": "For the button label, use تأكيد، not موافق.",
+    "note": "Variant «a» (the script's own marks). An English phrase: a comma immediately after an Arabic word before English; the line ends with an Arabic word and a Latin period (the same in both)."
+  },
+  {
+    "id": "tw-ru-04b",
+    "pair": "tw-ru-04a",
+    "category": "twins",
+    "text": "For the button label, use تأكيد, not موافق.",
+    "note": "Variant «b» (Latin marks). An English phrase: a comma immediately after an Arabic word before English; the line ends with an Arabic word and a Latin period (the same in both)."
+  },
+  {
+    "id": "tw-ru-05a",
+    "pair": "tw-ru-05b",
+    "category": "twins",
+    "text": "«Где вокзал?» по-арабски — «أين المحطة؟»",
+    "note": "Variant «a» (the script's own marks). An Arabic quotation in guillemets at the very end of the line, the question mark before the closing guillemet; at the start of the line a Russian quotation with a Latin question mark (the same in both)."
+  },
+  {
+    "id": "tw-ru-05b",
+    "pair": "tw-ru-05a",
+    "category": "twins",
+    "text": "«Где вокзал?» по-арабски — «أين المحطة?»",
+    "note": "Variant «b» (Latin marks). An Arabic quotation in guillemets at the very end of the line, the question mark before the closing guillemet; at the start of the line a Russian quotation with a Latin question mark (the same in both)."
+  },
+  {
+    "id": "tw-num-01a",
+    "pair": "tw-num-01b",
+    "category": "twins",
+    "text": "راجع سورة البقرة (٢:٢٥٥)، ثم قارنها بالآية ٢٥٦.",
+    "note": "Variant «a» (the script's own digits). A verse number with a colon in parentheses immediately after an Arabic word, an Arabic comma after the parenthesis; a number at the end of the line before the period. Arabic-Indic digits versus European ones."
+  },
+  {
+    "id": "tw-num-01b",
+    "pair": "tw-num-01a",
+    "category": "twins",
+    "text": "راجع سورة البقرة (2:255)، ثم قارنها بالآية 256.",
+    "note": "Variant «b» (European digits). A verse number with a colon in parentheses immediately after an Arabic word, an Arabic comma after the parenthesis; a number at the end of the line before the period. Arabic-Indic digits versus European ones."
+  },
+  {
+    "id": "tw-num-02a",
+    "pair": "tw-num-02b",
+    "category": "twins",
+    "text": "صدر الإصدار الجديد في ١٢/١٢/٢٠٢٦، أي بعد ٣ أشهر من النسخة التجريبية.",
+    "note": "Variant «a» (the script's own digits). A date with slashes in an Arabic phrase, immediately followed by an Arabic comma; a lone digit between Arabic words. Arabic-Indic digits versus European ones."
+  },
+  {
+    "id": "tw-num-02b",
+    "pair": "tw-num-02a",
+    "category": "twins",
+    "text": "صدر الإصدار الجديد في 12/12/2026، أي بعد 3 أشهر من النسخة التجريبية.",
+    "note": "Variant «b» (European digits). A date with slashes in an Arabic phrase, immediately followed by an Arabic comma; a lone digit between Arabic words. Arabic-Indic digits versus European ones."
+  },
+  {
+    "id": "tw-num-03a",
+    "pair": "tw-num-03b",
+    "category": "twins",
+    "text": "این کار معمولاً ۵–۷ روز طول می‌کشد؛ نسخه‌ی ۲ زودتر آماده می‌شود.",
+    "note": "Variant «a» (the script's own digits). A range with an en dash (U+2013, not a hyphen) in a Persian phrase — the risk is that it will display as «7–5»; a lone digit after a word with a half-space (ZWNJ). Persian digits versus European ones."
+  },
+  {
+    "id": "tw-num-03b",
+    "pair": "tw-num-03a",
+    "category": "twins",
+    "text": "این کار معمولاً 5–7 روز طول می‌کشد؛ نسخه‌ی 2 زودتر آماده می‌شود.",
+    "note": "Variant «b» (European digits). A range with an en dash (U+2013, not a hyphen) in a Persian phrase — the risk is that it will display as «7–5»; a lone digit after a word with a half-space (ZWNJ). Persian digits versus European ones."
+  },
+  {
+    "id": "tw-num-04a",
+    "pair": "tw-num-04b",
+    "category": "twins",
+    "text": "На странице ٤٥ рукописи стоит год ١٤٤٧ по хиджре, это примерно 2025–2026 годы.",
+    "note": "Variant «a» (the script's own digits). A Russian phrase with Arabic-Indic numbers (in «b» European ones) next to a European range with an en dash, which is the same in both."
+  },
+  {
+    "id": "tw-num-04b",
+    "pair": "tw-num-04a",
+    "category": "twins",
+    "text": "На странице 45 рукописи стоит год 1447 по хиджре, это примерно 2025–2026 годы.",
+    "note": "Variant «b» (European digits). A Russian phrase with Arabic-Indic numbers (in «b» European ones) next to a European range with an en dash, which is the same in both."
+  }
+]

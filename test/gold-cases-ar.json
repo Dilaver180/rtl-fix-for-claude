@@ -1,0 +1,106 @@
+[
+ {
+  "id": "screenshot",
+  "dir": "ltr",
+  "units": [
+   {
+    "text": "النيل",
+    "dir": "rtl"
+   },
+   {
+    "text": "النبل",
+    "dir": "rtl"
+   },
+   {
+    "text": "الناش",
+    "dir": "rtl"
+   },
+   {
+    "text": "الناس",
+    "dir": "rtl"
+   },
+   {
+    "text": "صبت",
+    "dir": "rtl"
+   },
+   {
+    "text": "صبب",
+    "dir": "rtl"
+   },
+   {
+    "text": "قحاقة",
+    "dir": "rtl"
+   },
+   {
+    "text": "قحافة",
+    "dir": "rtl"
+   }
+  ],
+  "uncertain": false,
+  "why": "The connective «вместо» (instead of) and the explanations in parentheses form a Russian phrase, the Arabic words are examples in its quotes; the order is set by the Russian.",
+  "same_as_ru": true
+ },
+ {
+  "id": "ru-pairs",
+  "dir": "ltr",
+  "units": [
+   {
+    "text": "الناش",
+    "dir": "rtl"
+   },
+   {
+    "text": "الناس",
+    "dir": "rtl"
+   },
+   {
+    "text": "صبت",
+    "dir": "rtl"
+   },
+   {
+    "text": "صبب",
+    "dir": "rtl"
+   }
+  ],
+  "uncertain": false,
+  "why": "The Russian phrase «В книге: … вместо …» (In the book: … instead of …), the Arabic words are examples in quotes.",
+  "same_as_ru": true
+ },
+ {
+  "id": "en-pairs",
+  "dir": "ltr",
+  "units": [
+   {
+    "text": "الناش",
+    "dir": "rtl"
+   },
+   {
+    "text": "الناس",
+    "dir": "rtl"
+   },
+   {
+    "text": "صبت",
+    "dir": "rtl"
+   },
+   {
+    "text": "صبب",
+    "dir": "rtl"
+   }
+  ],
+  "uncertain": false,
+  "why": "The English phrase «… instead of …», the Arabic words are examples in quotes.",
+  "same_as_ru": true
+ },
+ {
+  "id": "basmala",
+  "dir": "ltr",
+  "units": [
+   {
+    "text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+    "dir": "rtl"
+   }
+  ],
+  "uncertain": false,
+  "why": "An English sentence with a subject and a predicate, the basmala is a quotation inside it.",
+  "same_as_ru": true
+ }
+]

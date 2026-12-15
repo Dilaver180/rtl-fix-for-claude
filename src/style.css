@@ -1,0 +1,78 @@
+:root {
+  --bg: #f7f6f3;
+  --card: #ffffff;
+  --line: #e2dfd8;
+  --muted: #6b6860;
+  --bad: #b3261e;
+  --good: #1e6b3a;
+  --accent: #2b4c7e;
+  font-family: system-ui, "Segoe UI", "Noto Naskh Arabic", "Noto Sans Hebrew", sans-serif;
+  color: #1d1c1a;
+  background: var(--bg);
+}
+
+body { margin: 0; }
+
+.top { padding: 16px 24px 8px; }
+h1 { font-size: 20px; margin: 0 0 6px; }
+.lead { margin: 0 0 10px; color: var(--muted); font-size: 14px; max-width: 980px; }
+.summary { font-size: 14px; margin-bottom: 10px; }
+.summary b { font-variant-numeric: tabular-nums; }
+.tools { display: flex; gap: 12px; align-items: center; margin-bottom: 10px; font-size: 14px; }
+.own { display: block; font-size: 14px; color: var(--muted); }
+.own textarea {
+  display: block; width: 100%; max-width: 980px; margin-top: 4px; font: inherit; font-size: 16px;
+  padding: 8px; border: 1px solid var(--line); border-radius: 6px; unicode-bidi: plaintext;
+}
+
+.cols-head, .row {
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr));
+  gap: 8px;
+  padding: 0 24px;
+}
+.cols-head {
+  position: sticky; top: 0; z-index: 1; background: var(--bg);
+  padding-top: 8px; padding-bottom: 8px; border-bottom: 1px solid var(--line);
+}
+.cols-head div { font-weight: 600; font-size: 14px; }
+.cols-head small { display: block; font-weight: 400; color: var(--muted); }
+
+.group { padding: 18px 24px 4px; }
+.group h2 { font-size: 16px; margin: 0; }
+.group p { margin: 2px 0 0; color: var(--muted); font-size: 13px; }
+
+.case-title { padding: 10px 24px 4px; font-size: 13px; }
+.case-title .badge { margin-inline-start: 8px; }
+.case-title .logical { display: block; color: var(--muted); font-family: ui-monospace, Consolas, monospace; font-size: 12px; }
+
+.row { padding-bottom: 6px; }
+.cell {
+  background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px;
+  min-width: 0;
+}
+.cell > p, .cell > pre { margin: 0; font-size: 17px; line-height: 1.7; }
+.cell > pre { font-size: 14px; background: #f3f1ec; padding: 6px 8px; border-radius: 4px; overflow-x: auto; }
+.cell .plain { unicode-bidi: plaintext; text-align: start; }
+.meta {
+  margin-top: 6px; font-size: 11.5px; color: var(--muted);
+  font-family: ui-monospace, Consolas, monospace; direction: ltr; text-align: left;
+}
+.meta .dir { font-weight: 600; }
+.diff { color: var(--bad); font-weight: 700; }
+.same { color: var(--good); }
+
+.case-id {
+  font-family: ui-monospace, Consolas, monospace; font-size: 13px; font-weight: 700; color: #fff;
+  background: var(--accent); padding: 1px 6px; border-radius: 4px; text-decoration: none; margin-inline-end: 6px;
+}
+.why { display: block; color: var(--muted); font-size: 12px; font-weight: 400; }
+.cell .na { color: var(--muted); font-size: 13px; }
+
+.badge { font-size: 12px; padding: 1px 6px; border-radius: 10px; border: 1px solid currentColor; }
+.badge.ok { color: var(--good); }
+.badge.fail { color: var(--bad); }
+.badge.na { color: var(--muted); }
+
+/* Variant "line": a long isolate always gets its own full-width line. */
+.cell bdi.line { display: inline-block; width: 100%; }

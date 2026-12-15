@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "RTL Fix for AI Chats",
+  "version": "0.1.0",
+  "description": "Right-to-left and mixed-direction text (Arabic, Hebrew, Persian, Urdu) in AI chat pages: paragraph direction and isolated opposite-direction runs. Changes only direction markup; sends nothing.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://claude.ai/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

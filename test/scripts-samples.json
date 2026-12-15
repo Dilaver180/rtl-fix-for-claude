@@ -1,0 +1,218 @@
+[
+  {
+    "id": "he-01",
+    "category": "code",
+    "text": "כדי להתקין את הספרייה, הריצו `npm install bidi-js` ואז ייבאו אותה בעזרת `import bidiFactory from 'bidi-js'`. אם מופיעה שגיאה, ודאו שגרסת Node היא 18 ומעלה.",
+    "note": "A Hebrew paragraph with commands in backticks and a version number: the code must not get mixed up with the neighboring words."
+  },
+  {
+    "id": "he-02",
+    "category": "starts-other",
+    "text": "GitHub מציג את הקובץ הזה בצורה שבורה: הסוגריים בסוף השורה קופצים להתחלה שלה. בדקתי ב-Chrome וב-Firefox, והתוצאה זהה.",
+    "note": "A Hebrew paragraph begins with a Latin word; plus a Hebrew prefix with a hyphen before Latin names."
+  },
+  {
+    "id": "he-03",
+    "category": "numbers",
+    "text": "בבדיקה האחרונה 37 מתוך 40 הודעות הוצגו נכון, כלומר 92.5%. השגיאות שנשארו קשורות למספרים כמו 3.14 ו-1,000 ולתאריכים בפורמט 12/12/2026.",
+    "note": "Numbers, a decimal fraction, a percentage, a thousands separator and a date with slashes inside a Hebrew paragraph."
+  },
+  {
+    "id": "he-04",
+    "category": "brackets",
+    "text": "ההגדרה נמצאת בקובץ ההגדרות (settings.json) תחת המפתח \"direction\". אם הערך הוא \"auto\", הדפדפן קובע את הכיוון לפי האות החזקה הראשונה [UAX #9].",
+    "note": "Latin in round parentheses, straight quotes and square brackets inside a Hebrew paragraph: the brackets must stay paired and in place."
+  },
+  {
+    "id": "he-05",
+    "category": "list-item",
+    "text": "- לבדוק את ה-API החדש (גרסה 2.1) לפני שמעדכנים את ה-README.",
+    "note": "A Hebrew list item: Latin abbreviations after a prefix with a hyphen and a version number in parentheses."
+  },
+  {
+    "id": "he-06",
+    "category": "quotes",
+    "text": "הלקוח כתב לנו ברוסית: \"Текст отображается задом наперёд\", וצירף צילום מסך מ-iOS 17. ביקשתי ממנו לשלוח גם קישור לשיחה: https://example.com/chat/123.",
+    "note": "A Cyrillic quotation in quotes with a comma after them and a URL at the end of the sentence inside a Hebrew paragraph."
+  },
+  {
+    "id": "he-07",
+    "category": "pairs",
+    "text": "Редактор попросил заменить слова: עדכון вместо שינוי, קובץ вместо מסמך. Пары אישור — ביטול и כן — לא оставляем как есть.",
+    "note": "Pairs «X вместо Y» (X instead of Y) in Hebrew separated by commas, and pairs separated by dashes in a Russian paragraph: tests the order of adjacent inserts."
+  },
+  {
+    "id": "he-08",
+    "category": "starts-other",
+    "text": "שלום רב — так начинается каждое письмо от наших партнёров, и в списке входящих эта строка прижимается к правому краю. Остальной текст письма написан по-русски.",
+    "note": "A Russian paragraph begins with a Hebrew phrase and a dash: the direction by the first strong letter will come out right to left."
+  },
+  {
+    "id": "he-09",
+    "category": "phrase",
+    "text": "The button label reads שמור את השינויים (save the changes), but on narrow screens the last word wraps to the next line and lands on the wrong side.",
+    "note": "A three-word Hebrew phrase with a translation in parentheses inside an English sentence, including when the line wraps."
+  },
+  {
+    "id": "he-10",
+    "category": "glossary",
+    "text": "מקלדת — клавиатура (ж. р., мн. ч. מקלדות)",
+    "note": "A dictionary line «word — translation»: Hebrew at the start of the line and again in parentheses at the end."
+  },
+  {
+    "id": "he-11",
+    "category": "quotes",
+    "text": "Коллега ответил «אין בעיה, נדבר מחר» и поставил смайлик. По-русски это «без проблем, поговорим завтра».",
+    "note": "A Hebrew quotation with a comma inside Russian guillemets."
+  },
+  {
+    "id": "he-12",
+    "category": "numbers",
+    "text": "Итоги опроса: 64% ответили כן, 28% — לא, остальные 8% выбрали אולי. Данные на 3 декабря 2026 года.",
+    "note": "Percentages before Hebrew words and a dash between a percentage and an insert in a Russian paragraph."
+  },
+  {
+    "id": "fa-01",
+    "category": "code",
+    "text": "برای نصب کتابخانه، دستور `npm install bidi-js` را اجرا کنید و سپس پروژه را با `npm run build` دوباره بسازید. اگر خطایی دیدید، نسخه‌ی Node را بررسی کنید.",
+    "note": "A Persian paragraph with commands in backticks, a Persian comma after a name and a half-space (ZWNJ) in the neighboring word."
+  },
+  {
+    "id": "fa-02",
+    "category": "starts-other",
+    "text": "Telegram پیام‌های فارسی را درست نشان می‌دهد، ولی وقتی وسط جمله یک کلمه‌ی انگلیسی بیاید، نقطه‌ی آخر جمله به اول خط می‌پرد.",
+    "note": "A Persian paragraph begins with a Latin word; many words with a half-space (ZWNJ)."
+  },
+  {
+    "id": "fa-03",
+    "category": "numbers",
+    "text": "در آزمایش دیروز ۴۵ درصد پیام‌ها نامرتب نمایش داده شدند؛ امروز این رقم به 12% رسید. گزارش کامل با تاریخ 2026-12-11 در پوشه‌ی reports است.",
+    "note": "Persian and Latin digits, a percentage and an ISO date with hyphens in one Persian paragraph."
+  },
+  {
+    "id": "fa-04",
+    "category": "brackets",
+    "text": "در HTML ویژگی (dir=\"auto\") جهت هر پاراگراف را جداگانه تعیین می‌کند. اگر پاراگراف با یک کلمه‌ی لاتین شروع شود، ممکن است جهت اشتباه انتخاب شود [نگاه کنید به UAX #9].",
+    "note": "An attribute with quotes in round parentheses and a link with mixed text in square brackets inside a Persian paragraph."
+  },
+  {
+    "id": "fa-05",
+    "category": "code",
+    "text": "مستندات را می‌توانید در https://example.com/docs/rtl ببینید. بعد فایل `config/i18n.yaml` را باز کنید؛ مقدار `locale: fa-IR` باید در خط ۱۴ باشد.",
+    "note": "A URL immediately followed by a Persian verb, a file path and a configuration line in backticks in a Persian paragraph."
+  },
+  {
+    "id": "fa-06",
+    "category": "quotes",
+    "text": "کاربر نوشته بود که در نسخه‌ی macOS به جای «ذخیره» دکمه‌ی «Сохранить» نمایش داده می‌شود. اسکرین‌شات را هم برایمان فرستاده است.",
+    "note": "Cyrillic and Persian in guillemets next to Latin inside a Persian paragraph."
+  },
+  {
+    "id": "fa-07",
+    "category": "pairs",
+    "text": "Корректор просит писать می‌خواهم вместо میخواهم, کتاب‌ها вместо کتابها — то есть с полупробелом (ZWNJ) внутри слова.",
+    "note": "Pairs «X вместо Y» (X instead of Y) in Persian separated by commas in a Russian paragraph: forms with and without a half-space (ZWNJ) stand side by side."
+  },
+  {
+    "id": "fa-08",
+    "category": "starts-other",
+    "text": "سلام is the first word of almost every support ticket from our Persian-speaking users, so the whole preview line gets right-aligned. The rest of the message is usually in English.",
+    "note": "An English paragraph begins with a Persian word: the direction by the first strong letter will come out right to left."
+  },
+  {
+    "id": "fa-09",
+    "category": "phrase",
+    "text": "The toggle labelled پیش‌نمایش پیام‌های جدید (new message preview) gets cut off on narrow screens, right in the middle of the second word.",
+    "note": "A phrase of three Persian words with half-spaces (ZWNJ) and a translation in parentheses inside an English sentence."
+  },
+  {
+    "id": "fa-10",
+    "category": "glossary",
+    "text": "برنامه‌نویسی — программирование (букв. «написание программ»)",
+    "note": "A dictionary line «word — translation», a Persian word with a half-space (ZWNJ) at the start of the line."
+  },
+  {
+    "id": "fa-11",
+    "category": "list-item",
+    "text": "- Проверить, как переносится слово فایل‌ها (файлы) при ширине окна 320 px и масштабе 150%.",
+    "note": "A Russian list item with a Persian word, a translation in parentheses, numbers and a percentage."
+  },
+  {
+    "id": "fa-12",
+    "category": "numbers",
+    "text": "Ответы распределились так: بله — 71%, خیر — 22%, نمی‌دانم — 7%. Опрос закрыт 10.12.2026.",
+    "note": "«Persian word — percentage» pairs in a row separated by commas in a Russian paragraph."
+  },
+  {
+    "id": "ur-01",
+    "category": "starts-other",
+    "text": "WhatsApp پر اردو پیغام ٹھیک دکھائی دیتا ہے، لیکن جب جملے میں کوئی انگریزی لفظ آ جائے تو آخری فل اسٹاپ لائن کے شروع میں چلا جاتا ہے۔",
+    "note": "An Urdu paragraph begins with a Latin name and ends with an Urdu full stop."
+  },
+  {
+    "id": "ur-02",
+    "category": "code",
+    "text": "پہلے `git pull origin main` چلائیں، پھر `npm test` چلا کر دیکھیں۔ اگر 3 سے زیادہ ٹیسٹ فیل ہوں تو مجھے بتا دیں۔",
+    "note": "Commands in backticks immediately followed by an Arabic comma or a word, in an Urdu paragraph."
+  },
+  {
+    "id": "ur-03",
+    "category": "numbers",
+    "text": "اس مہینے کی رپورٹ کے مطابق 78% صارفین نے نیا ورژن 2.4 انسٹال کر لیا ہے۔ اگلی اپ ڈیٹ ۱۵ جنوری ۲۰۲۷ کو آئے گی۔",
+    "note": "Latin and Urdu digits, a percentage and a version number in an Urdu paragraph."
+  },
+  {
+    "id": "ur-04",
+    "category": "brackets",
+    "text": "سیٹنگز میں جا کر زبان (Language) میں اردو منتخب کریں اور پھر [Apply] کا بٹن دبائیں۔ تبدیلی فوراً نظر آئے گی۔",
+    "note": "Latin in round and square brackets inside an Urdu paragraph."
+  },
+  {
+    "id": "ur-05",
+    "category": "pairs",
+    "text": "Two common slips in Urdu chats: ہے instead of ہیں, کی instead of کے — each one breaks the agreement in the sentence.",
+    "note": "Two «X instead of Y» pairs in Urdu in a row, separated by a comma and a dash, in an English paragraph."
+  },
+  {
+    "id": "ur-06",
+    "category": "starts-other",
+    "text": "شکریہ — так закончил письмо наш переводчик, и в превью вся строка ушла к правому краю. Само письмо было на английском.",
+    "note": "A Russian paragraph begins with an Urdu word and a dash."
+  },
+  {
+    "id": "ur-07",
+    "category": "glossary",
+    "text": "کتاب — книга (ж. р., мн. ч. کتابیں)",
+    "note": "A dictionary line «word — translation» with a plural form in Urdu in parentheses."
+  },
+  {
+    "id": "ur-08",
+    "category": "list-item",
+    "text": "- Replace the label “محفوظ کریں” (Save) with “ابھی محفوظ کریں” (Save now) in version 2.3.",
+    "note": "An English list item with two Urdu phrases in typographic quotes and translations in parentheses."
+  },
+  {
+    "id": "ar-01",
+    "category": "code",
+    "text": "جربت `npm run build` على Windows 11 وظهر الخطأ `ENOENT` في السطر ٤٢. هل المشكلة في المسار أم في إصدار Node 20؟",
+    "note": "A technical chat in Arabic: code in backticks, Eastern Arabic-Indic digits and an Arabic question mark immediately after Latin with a number."
+  },
+  {
+    "id": "ar-02",
+    "category": "starts-other",
+    "text": "Docker يعمل عندي بدون مشاكل، لكن الحاوية تتوقف بعد 30 ثانية برمز الخروج 137. هل السبب نفاد الذاكرة (OOM)؟",
+    "note": "An Arabic paragraph begins with a Latin word; numbers and an abbreviation in parentheses before the Arabic question mark."
+  },
+  {
+    "id": "ar-03",
+    "category": "pairs",
+    "text": "In the Arabic UI we now use إعدادات instead of تهيئة, and حفظ التغييرات instead of احفظ — see PR #482 for the full list of strings.",
+    "note": "Arabic «X instead of Y» pairs (one of them a two-word phrase) separated by a comma, and a PR number, in an English paragraph."
+  },
+  {
+    "id": "ar-04",
+    "category": "quotes",
+    "text": "The user wrote \"الزر لا يعمل بعد التحديث\" and says it happens in 3 of 5 attempts (60%) since version 2.0.1.",
+    "note": "An Arabic quotation in straight quotes, followed by numbers and a percentage in parentheses, in an English paragraph."
+  }
+]

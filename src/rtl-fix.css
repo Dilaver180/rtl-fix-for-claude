@@ -1,0 +1,25 @@
+/* rtl-fix.css — styles for the rehype-bidi and pm-bidi plugins. Load it together with them. */
+
+/* An opposite-direction isolate is a single block:
+   if it fits on the line, it stays there whole; if not, it moves to the next line whole;
+   if it's longer than a line, it wraps only inside itself, and no outside text gets into its lines. */
+bdi.bidi-block { display: inline-block; max-width: 100%; text-decoration: inherit; }
+/* text-decoration: inherit — a link underline or <del> strike-through does not carry over to an inline-block on its own. */
+
+/* Punctuation right after an isolate («;», «.», «,») sticks to its last line instead of wrapping alone;
+   if the isolate is full width, the mark hangs past the edge by its own width. */
+.bidi-tail { white-space: nowrap; }
+.bidi-tail > bdi.bidi-block { white-space: normal; max-width: calc(100% - 1.5em); }   /* room for the marks around it */
+
+/* A table aligns to the start edge of its own direction, not the UI's. */
+table[dir] { margin-inline: 0 auto; }
+
+/* A bidi control character in code (embedding, override, isolate) sits in its own isolate, so it cannot reorder the code around
+   it, and shows as a label; the character itself stays in the text and in a copy (rehype-bidi, isolateInCode). */
+bdi.bidi-ctrl::before { content: 'U+' attr(data-cp); font: 0.75em/1 ui-monospace, monospace; padding: 0 0.2em; margin: 0 0.1em;
+  border: 1px solid currentColor; border-radius: 3px; opacity: 0.75; }
+
+/* A list item in the other direction than its list: the marker goes into the item's own start margin. With the list's padding
+   it sat on the list's side and stuck out past the edge (final review, 13.12). Only lists that mix directions are touched. */
+:is(ul, ol)[dir="ltr"]:has(> li[dir="rtl"]), :is(ul, ol)[dir="rtl"]:has(> li[dir="ltr"]) { padding-inline-start: 0; }
+:is(ul, ol)[dir="ltr"]:has(> li[dir="rtl"]) > li, :is(ul, ol)[dir="rtl"]:has(> li[dir="ltr"]) > li { margin-inline-start: 1.6em; }

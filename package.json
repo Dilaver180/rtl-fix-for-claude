@@ -1,0 +1,38 @@
+{
+  "name": "rtl-fix-for-claude",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5173 --strictPort",
+    "build": "vite build",
+    "test": "node test/run.mjs && node test/plugin.mjs && node test/noharm.mjs && node test/react-safety.mjs && node test/regressions.mjs",
+    "shots": "node test/shots.mjs",
+    "build:userscript": "node userscript/build.mjs",
+    "build:extension": "node extension/build.mjs"
+  },
+  "devDependencies": {
+    "bidi-js": "^1.0.3",
+    "hast-util-to-string": "^3.0.1",
+    "jsdom": "^24.1.3",
+    "playwright-core": "^1.66.0",
+    "prosemirror-commands": "^1.7.2",
+    "prosemirror-history": "^1.5.3",
+    "prosemirror-keymap": "^1.2.3",
+    "prosemirror-model": "^1.25.13",
+    "prosemirror-schema-basic": "^1.2.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "rehype-stringify": "^10.0.1",
+    "remark-gfm": "^4.0.1",
+    "remark-parse": "^11.0.0",
+    "remark-rehype": "^11.1.2",
+    "unified": "^11.0.5",
+    "vite": "^8.4.2"
+  },
+  "dependencies": {
+    "prosemirror-state": "^1.4.4",
+    "prosemirror-view": "^1.44.3"
+  },
+  "description": "Bidi fix for the Claude chat UI: paragraph direction and isolated inserts for Arabic, Hebrew, Persian and mixed text",
+  "license": "MIT"
+}

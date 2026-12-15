@@ -1,0 +1,306 @@
+[
+ {
+  "id": "screenshot",
+  "dir": "ltr",
+  "units": [
+   {
+    "text": "النيل",
+    "dir": "rtl"
+   },
+   {
+    "text": "النبل",
+    "dir": "rtl"
+   },
+   {
+    "text": "الناش",
+    "dir": "rtl"
+   },
+   {
+    "text": "الناس",
+    "dir": "rtl"
+   },
+   {
+    "text": "صبت",
+    "dir": "rtl"
+   },
+   {
+    "text": "صبب",
+    "dir": "rtl"
+   },
+   {
+    "text": "قحاقة",
+    "dir": "rtl"
+   },
+   {
+    "text": "قحافة",
+    "dir": "rtl"
+   }
+  ],
+  "uncertain": false,
+  "why": "The frame is Russian («вместо» (instead of), explanations in parentheses); eight separate word pairs in quotes."
+ },
+ {
+  "id": "ru-pairs",
+  "dir": "ltr",
+  "units": [
+   {
+    "text": "الناش",
+    "dir": "rtl"
+   },
+   {
+    "text": "الناس",
+    "dir": "rtl"
+   },
+   {
+    "text": "صبت",
+    "dir": "rtl"
+   },
+   {
+    "text": "صبب",
+    "dir": "rtl"
+   }
+  ],
+  "uncertain": false,
+  "why": "Russian frame, four separate Arabic words in the frame's quotes."
+ },
+ {
+  "id": "en-pairs",
+  "dir": "ltr",
+  "units": [
+   {
+    "text": "الناش",
+    "dir": "rtl"
+   },
+   {
+    "text": "الناس",
+    "dir": "rtl"
+   },
+   {
+    "text": "صبت",
+    "dir": "rtl"
+   },
+   {
+    "text": "صبب",
+    "dir": "rtl"
+   }
+  ],
+  "uncertain": false,
+  "why": "English frame («instead of»), each word in quotes is a separate insert."
+ },
+ {
+  "id": "en-paren",
+  "dir": "ltr",
+  "units": [
+   {
+    "text": "الناس",
+    "dir": "rtl"
+   }
+  ],
+  "uncertain": false,
+  "why": "An English phrase, the Arabic word in the frame's parentheses."
+ },
+ {
+  "id": "phrase",
+  "dir": "ltr",
+  "units": [
+   {
+    "text": "ابن طلحة",
+    "dir": "rtl"
+   },
+   {
+    "text": "ابن لأبي طلحة",
+    "dir": "rtl"
+   }
+  ],
+  "uncertain": false,
+  "why": "Russian frame; each quotation is one Arabic phrase."
+ },
+ {
+  "id": "ru-starts-ar",
+  "dir": "ltr",
+  "units": [
+   {
+    "text": "الناس",
+    "dir": "rtl"
+   },
+   {
+    "text": "الناش",
+    "dir": "rtl"
+   }
+  ],
+  "uncertain": false,
+  "why": "The connectives and explanations are Russian; the only Arabic is the quoted words."
+ },
+ {
+  "id": "ar-starts-en",
+  "dir": "rtl",
+  "units": [
+   {
+    "text": "React",
+    "dir": "ltr"
+   }
+  ],
+  "uncertain": false,
+  "why": "An Arabic sentence; the English library name is the subject and an insert."
+ },
+ {
+  "id": "ar-starts-file",
+  "dir": "rtl",
+  "units": [
+   {
+    "text": "index.js",
+    "dir": "ltr"
+   }
+  ],
+  "uncertain": false,
+  "why": "An Arabic sentence; the file name is an LTR insert."
+ },
+ {
+  "id": "ar-inline-code",
+  "dir": "rtl",
+  "units": [
+   {
+    "text": "`fetch()`",
+    "dir": "ltr"
+   },
+   {
+    "text": "index.js",
+    "dir": "ltr"
+   }
+  ],
+  "uncertain": false,
+  "why": "Arabic frame; inline code in backticks and the file name are LTR."
+ },
+ {
+  "id": "he-formula",
+  "dir": "rtl",
+  "units": [
+   {
+    "text": "$x^2 + y^2 = r^2$",
+    "dir": "ltr"
+   }
+  ],
+  "uncertain": false,
+  "why": "A Hebrew sentence; the whole formula, including $…$, is LTR."
+ },
+ {
+  "id": "ar-url",
+  "dir": "rtl",
+  "units": [
+   {
+    "text": "https://example.com/docs",
+    "dir": "ltr"
+   }
+  ],
+  "uncertain": false,
+  "why": "Arabic frame, the URL is an LTR insert."
+ },
+ {
+  "id": "fa-zwnj",
+  "dir": "rtl",
+  "units": [
+   {
+    "text": "Python",
+    "dir": "ltr"
+   }
+  ],
+  "uncertain": false,
+  "why": "A Persian sentence (the ZWNJ inside a word is part of the frame), Python is an insert."
+ },
+ {
+  "id": "ur-en",
+  "dir": "rtl",
+  "units": [
+   {
+    "text": "React",
+    "dir": "ltr"
+   }
+  ],
+  "uncertain": false,
+  "why": "A sentence in Urdu, React is an English insert."
+ },
+ {
+  "id": "he-en",
+  "dir": "rtl",
+  "units": [
+   {
+    "text": "Next.js",
+    "dir": "ltr"
+   },
+   {
+    "text": "TypeScript",
+    "dir": "ltr"
+   }
+  ],
+  "uncertain": false,
+  "why": "Hebrew; the prefix «and» with its hyphen belongs to the Hebrew, the inserts are only the names."
+ },
+ {
+  "id": "ar-numbers",
+  "dir": "rtl",
+  "units": [
+   {
+    "text": "2:255",
+    "dir": "ltr"
+   }
+  ],
+  "uncertain": false,
+  "why": "Arabic frame; the surah:ayah number reads left to right."
+ },
+ {
+  "id": "ar-hindi",
+  "dir": "rtl",
+  "units": [
+   {
+    "text": "नमस्ते",
+    "dir": "ltr"
+   }
+  ],
+  "uncertain": false,
+  "why": "An Arabic sentence; the Hindi word (Devanagari, LTR) is an insert."
+ },
+ {
+  "id": "basmala",
+  "dir": "ltr",
+  "units": [
+   {
+    "text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+    "dir": "rtl"
+   }
+  ],
+  "uncertain": false,
+  "why": "English frame; the basmala is one Arabic phrase with vowel marks."
+ },
+ {
+  "id": "fsi-start",
+  "dir": "ltr",
+  "units": [
+   {
+    "text": "الناش",
+    "dir": "rtl"
+   },
+   {
+    "text": "الناس",
+    "dir": "rtl"
+   }
+  ],
+  "uncertain": false,
+  "why": "The frame is Russian («вместо» (instead of)); the inserts are the words inside FSI…PDI, the control characters themselves are not included."
+ },
+ {
+  "id": "lrm-fsi",
+  "dir": "ltr",
+  "units": [
+   {
+    "text": "الناش",
+    "dir": "rtl"
+   },
+   {
+    "text": "الناس",
+    "dir": "rtl"
+   }
+  ],
+  "uncertain": false,
+  "why": "An explicit LRM at the start and a Russian frame; the inserts are the words inside FSI…PDI."
+ }
+]

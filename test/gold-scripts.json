@@ -1,0 +1,368 @@
+[
+ {
+  "id": "he-01",
+  "dir": "rtl",
+  "units": [
+   { "text": "`npm install bidi-js`", "dir": "ltr" },
+   { "text": "`import bidiFactory from 'bidi-js'`", "dir": "ltr" },
+   { "text": "Node", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "A Hebrew paragraph; two commands in backticks and a Latin name. The number 18 is separated from the name by a Hebrew word and stays in the paragraph's flow."
+ },
+ {
+  "id": "he-02",
+  "dir": "rtl",
+  "units": [
+   { "text": "GitHub", "dir": "ltr" },
+   { "text": "Chrome", "dir": "ltr" },
+   { "text": "Firefox", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "The grammar is Hebrew; a Latin word at the start does not change the direction. The Hebrew prefix with a hyphen stays outside the inserts."
+ },
+ {
+  "id": "he-03",
+  "dir": "rtl",
+  "units": [],
+  "uncertain": false,
+  "why": "A Hebrew paragraph with no Latin: lone numbers, a percentage and a date stand in the paragraph's flow, there are no separate inserts."
+ },
+ {
+  "id": "he-04",
+  "dir": "rtl",
+  "units": [
+   { "text": "(settings.json)", "dir": "ltr" },
+   { "text": "\"direction\"", "dir": "ltr" },
+   { "text": "\"auto\"", "dir": "ltr" },
+   { "text": "[UAX #9]", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "A Hebrew paragraph; inside each pair of parentheses and quotes there is only Latin, so the inserts take their enclosing marks with them."
+ },
+ {
+  "id": "he-05",
+  "dir": "rtl",
+  "units": [
+   { "text": "API", "dir": "ltr" },
+   { "text": "README", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "A Hebrew list item; two Latin abbreviations after a prefix with a hyphen. The parentheses contain a Hebrew word with a version number, this is not an insert."
+ },
+ {
+  "id": "he-06",
+  "dir": "rtl",
+  "units": [
+   { "text": "\"Текст отображается задом наперёд\"", "dir": "ltr" },
+   { "text": "iOS 17", "dir": "ltr" },
+   { "text": "https://example.com/chat/123", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "A Hebrew paragraph; a Russian quotation with its own quote marks, a Latin name with a number, and a URL (the final period is outside)."
+ },
+ {
+  "id": "he-07",
+  "dir": "ltr",
+  "units": [
+   { "text": "עדכון", "dir": "rtl" },
+   { "text": "שינוי", "dir": "rtl" },
+   { "text": "קובץ", "dir": "rtl" },
+   { "text": "מסמך", "dir": "rtl" },
+   { "text": "אישור", "dir": "rtl" },
+   { "text": "ביטול", "dir": "rtl" },
+   { "text": "כן", "dir": "rtl" },
+   { "text": "לא", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "The frame is Russian; eight separate words: the pairs joined by «вместо» (instead of), the comma and the dash do not merge, otherwise they would swap places."
+ },
+ {
+  "id": "he-08",
+  "dir": "ltr",
+  "units": [
+   { "text": "שלום רב", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "A Russian paragraph that begins with a Hebrew quotation: two words in a row are one insert, the dash belongs to the frame."
+ },
+ {
+  "id": "he-09",
+  "dir": "ltr",
+  "units": [
+   { "text": "שמור את השינויים", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "An English sentence; a three-word Hebrew phrase is one insert, the translation in parentheses belongs to the frame."
+ },
+ {
+  "id": "he-10",
+  "dir": "ltr",
+  "units": [
+   { "text": "מקלדת", "dir": "rtl" },
+   { "text": "מקלדות", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "A dictionary line: the direction is set by the reader (LTR). The parenthesis opens inside a Russian gloss and encloses it whole, the insert is only the word."
+ },
+ {
+  "id": "he-11",
+  "dir": "ltr",
+  "units": [
+   { "text": "«אין בעיה, נדבר מחר»", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "A Russian paragraph; the Hebrew quotation is one coherent sentence (the comma is inside the phrase, not between separate words), together with its guillemets."
+ },
+ {
+  "id": "he-12",
+  "dir": "ltr",
+  "units": [
+   { "text": "כן", "dir": "rtl" },
+   { "text": "לא", "dir": "rtl" },
+   { "text": "אולי", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "A Russian paragraph; three separate Hebrew words, the percentages and the dash stay in the Russian frame."
+ },
+ {
+  "id": "fa-01",
+  "dir": "rtl",
+  "units": [
+   { "text": "`npm install bidi-js`", "dir": "ltr" },
+   { "text": "`npm run build`", "dir": "ltr" },
+   { "text": "Node", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "A Persian paragraph; two commands in backticks and a Latin name."
+ },
+ {
+  "id": "fa-02",
+  "dir": "rtl",
+  "units": [
+   { "text": "Telegram", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "The grammar is Persian; the Latin name at the start is the only insert."
+ },
+ {
+  "id": "fa-03",
+  "dir": "rtl",
+  "units": [
+   { "text": "reports", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "A Persian paragraph, «reports» is an insert. The ISO date in Latin digits and «12%» stay in the flow: an RTL reader reads the date right to left in logical order (year, month, day), whereas isolating it would likewise flip ranges written the same way, such as «5-7». A design decision based on reading logic."
+ },
+ {
+  "id": "fa-04",
+  "dir": "rtl",
+  "units": [
+   { "text": "HTML", "dir": "ltr" },
+   { "text": "(dir=\"auto\")", "dir": "ltr" },
+   { "text": "UAX #9", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "A Persian paragraph; the attribute takes its round parentheses with it. The square bracket is opened by a Persian phrase and encloses it whole, the insert inside is only the Latin link."
+ },
+ {
+  "id": "fa-05",
+  "dir": "rtl",
+  "units": [
+   { "text": "https://example.com/docs/rtl", "dir": "ltr" },
+   { "text": "`config/i18n.yaml`", "dir": "ltr" },
+   { "text": "`locale: fa-IR`", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "A Persian paragraph; a URL and two pieces of code in backticks. The line number in Persian digits stays in the paragraph's flow."
+ },
+ {
+  "id": "fa-06",
+  "dir": "rtl",
+  "units": [
+   { "text": "macOS", "dir": "ltr" },
+   { "text": "«Сохранить»", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "A Persian paragraph; a Latin name and a Russian word, each with its own guillemets. A Persian word inside guillemets is part of the paragraph."
+ },
+ {
+  "id": "fa-07",
+  "dir": "ltr",
+  "units": [
+   { "text": "می‌خواهم", "dir": "rtl" },
+   { "text": "میخواهم", "dir": "rtl" },
+   { "text": "کتاب‌ها", "dir": "rtl" },
+   { "text": "کتابها", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "The frame is Russian; four separate Persian words (pairs joined by «вместо» (instead of) and a comma), the half-space (ZWNJ) is part of the word."
+ },
+ {
+  "id": "fa-08",
+  "dir": "ltr",
+  "units": [
+   { "text": "سلام", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "An English paragraph that begins with a Persian word: the word is the subject of the English phrase, the direction is LTR."
+ },
+ {
+  "id": "fa-09",
+  "dir": "ltr",
+  "units": [
+   { "text": "پیش‌نمایش پیام‌های جدید", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "An English sentence; a three-word Persian phrase with half-spaces (ZWNJ) is one insert."
+ },
+ {
+  "id": "fa-10",
+  "dir": "ltr",
+  "units": [
+   { "text": "برنامه‌نویسی", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "A dictionary line: the direction is set by the reader (LTR); a Persian word with a half-space (ZWNJ) is one insert."
+ },
+ {
+  "id": "fa-11",
+  "dir": "ltr",
+  "units": [
+   { "text": "فایل‌ها", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "A Russian list item; one Persian word, the translation in parentheses and the numbers belong to the Russian frame."
+ },
+ {
+  "id": "fa-12",
+  "dir": "ltr",
+  "units": [
+   { "text": "بله", "dir": "rtl" },
+   { "text": "خیر", "dir": "rtl" },
+   { "text": "نمی‌دانم", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "A Russian paragraph; three separate Persian words, the dash and the percentages in Latin digits stay in the frame."
+ },
+ {
+  "id": "ur-01",
+  "dir": "rtl",
+  "units": [
+   { "text": "WhatsApp", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "The grammar is Urdu; the Latin name at the start is the only insert."
+ },
+ {
+  "id": "ur-02",
+  "dir": "rtl",
+  "units": [
+   { "text": "`git pull origin main`", "dir": "ltr" },
+   { "text": "`npm test`", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "An Urdu paragraph; two commands in backticks. The lone digit 3 stays in the paragraph's flow."
+ },
+ {
+  "id": "ur-03",
+  "dir": "rtl",
+  "units": [],
+  "uncertain": false,
+  "why": "An Urdu paragraph with no Latin: the percentage, the version number and the date in Urdu digits stay in the paragraph's flow."
+ },
+ {
+  "id": "ur-04",
+  "dir": "rtl",
+  "units": [
+   { "text": "(Language)", "dir": "ltr" },
+   { "text": "[Apply]", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "An Urdu paragraph; the round and square brackets contain only Latin, so the inserts take the brackets with them."
+ },
+ {
+  "id": "ur-05",
+  "dir": "ltr",
+  "units": [
+   { "text": "ہے", "dir": "rtl" },
+   { "text": "ہیں", "dir": "rtl" },
+   { "text": "کی", "dir": "rtl" },
+   { "text": "کے", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "English frame; four separate Urdu words, the pairs joined by «instead of» and a comma do not merge."
+ },
+ {
+  "id": "ur-06",
+  "dir": "ltr",
+  "units": [
+   { "text": "شکریہ", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "A Russian paragraph that begins with an Urdu word and a dash: the word is a quotation inside the Russian phrase."
+ },
+ {
+  "id": "ur-07",
+  "dir": "ltr",
+  "units": [
+   { "text": "کتاب", "dir": "rtl" },
+   { "text": "کتابیں", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "A dictionary line: the direction is set by the reader (LTR). The parenthesis is opened by a Russian gloss, the insert inside it is only the word."
+ },
+ {
+  "id": "ur-08",
+  "dir": "ltr",
+  "units": [
+   { "text": "محفوظ کریں", "dir": "rtl" },
+   { "text": "ابھی محفوظ کریں", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "An English list item; two Urdu phrases, each with its own typographic quotes. The translations in parentheses are the frame. The quotes “ ” are also the frame: they are not mirrored, so inside an RTL insert they would come out reversed (gold corrected after the last review round; claude.ai currently shows them correctly)."
+ },
+ {
+  "id": "ar-01",
+  "dir": "rtl",
+  "units": [
+   { "text": "`npm run build`", "dir": "ltr" },
+   { "text": "Windows 11", "dir": "ltr" },
+   { "text": "`ENOENT`", "dir": "ltr" },
+   { "text": "Node 20", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "An Arabic paragraph; code in backticks and Latin names with numbers next to it. The line number in Eastern Arabic-Indic digits stays in the flow, the question mark is outside."
+ },
+ {
+  "id": "ar-02",
+  "dir": "rtl",
+  "units": [
+   { "text": "Docker", "dir": "ltr" },
+   { "text": "(OOM)", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "The grammar is Arabic, a Latin word at the start does not change the direction. The numbers 30 and 137 stand between Arabic words, so they stay in the flow; the abbreviation takes its parentheses with it."
+ },
+ {
+  "id": "ar-03",
+  "dir": "ltr",
+  "units": [
+   { "text": "إعدادات", "dir": "rtl" },
+   { "text": "تهيئة", "dir": "rtl" },
+   { "text": "حفظ التغييرات", "dir": "rtl" },
+   { "text": "احفظ", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "English frame; four separate inserts, one of them a two-word phrase. The pairs joined by «instead of» do not merge."
+ },
+ {
+  "id": "ar-04",
+  "dir": "ltr",
+  "units": [
+   { "text": "\"الزر لا يعمل بعد التحديث\"", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "An English paragraph; the Arabic quotation is one insert together with its straight quotes. The numbers and the percentage belong to the frame."
+ }
+]

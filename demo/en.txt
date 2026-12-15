@@ -1,0 +1,26 @@
+This is a check of right-to-left text rendering. Reply with exactly this markdown — verbatim, unchanged, with no preface or comments, and not wrapped in a code block:
+
+## Arabic and Hebrew in an English answer
+
+Typos in the source: «الناش» instead of «الناس», «صبت» instead of «صبب».
+
+Years must not swap either: «١٩٣٩» → «١٩٢٩».
+
+In Hebrew: «ספר», «ספרייה», «סופר» — book, library, writer.
+
+شكرًا means "thank you" in Arabic.
+
+- كتاب — book
+- قلم — pen
+
+As the teacher explained in the second lesson, the sentence «الكتاب الذي قرأته أمس في المكتبة الجامعية كان مفيدًا جدًا» means "The book I read yesterday in the university library was very useful".
+
+| Arabic | Hebrew | English |
+|---|---|---|
+| كتاب | ספר | book |
+| مكتبة | ספרייה | library |
+
+```bash
+# الانتقال إلى مجلد التقارير
+cd ~/مستندات/تقارير/src
+```

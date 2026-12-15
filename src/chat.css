@@ -1,0 +1,41 @@
+:root {
+  --bg: #f7f6f3; --card: #fff; --line: #e2dfd8; --muted: #6b6860; --accent: #2b4c7e;
+  --chat-w: 100%;
+  font-family: system-ui, "Segoe UI", "Noto Naskh Arabic", "Noto Sans Hebrew", sans-serif;
+  color: #1d1c1a; background: var(--bg);
+}
+body { margin: 0; }
+.top { padding: 14px 24px 6px; }
+h1 { font-size: 20px; margin: 0 0 4px; }
+.lead { margin: 0 0 8px; color: var(--muted); font-size: 14px; max-width: 1000px; }
+.tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 14px; }
+.tools button.on { background: var(--accent); color: #fff; }
+#out { color: var(--muted); }
+
+.sides { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 10px 24px 24px; align-items: start; }
+.side > h2 { font-size: 15px; margin: 0 0 8px; }
+.chat { width: var(--chat-w); max-width: 100%; display: flex; flex-direction: column; gap: 12px; }
+
+.msg { font-size: 16px; line-height: 1.65; }
+.msg.user { background: #ece9e2; border-radius: 12px; padding: 8px 12px; align-self: flex-end; max-width: 90%; }
+.msg.user p { margin: 0; white-space: pre-wrap; }
+.msg.assistant { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 6px 14px; }
+.msg p { margin: 8px 0; }
+.msg h2 { font-size: 18px; margin: 10px 0 6px; }
+.msg code { font-family: ui-monospace, Consolas, monospace; font-size: 0.88em; background: #f0eee9; padding: 1px 4px; border-radius: 4px; }
+.msg pre { background: #f0eee9; padding: 8px 10px; border-radius: 6px; overflow-x: auto; }
+.msg pre code { background: none; padding: 0; }
+.msg table { border-collapse: collapse; margin-block: 8px; margin-inline: 0 auto; }   /* align to the edge by the table's own dir, not by the UI */
+.msg th, .msg td { border: 1px solid var(--line); padding: 3px 10px; text-align: start; }
+.msg blockquote { margin: 8px 0; padding-inline-start: 12px; border-inline-start: 3px solid #c9c4b8; color: #3d3b36; }
+
+/* Current behavior: the standard indent sits on the list itself, so markers follow the list's direction. */
+.side[data-mode="now"] .msg ul, .side[data-mode="now"] .msg ol { padding-inline-start: 1.6em; }
+/* Fix: the indent sits on each item, so the marker is on the side of that item's own direction. */
+.side[data-mode="fix"] .msg ul, .side[data-mode="fix"] .msg ol { padding-inline-start: 0; }
+.side[data-mode="fix"] .msg li { margin-inline-start: 1.6em; }
+
+.composer { display: block; margin-top: 14px; font-size: 13px; color: var(--muted); width: var(--chat-w); max-width: 100%; }
+.composer textarea { display: block; width: 100%; box-sizing: border-box; margin-top: 4px; font: inherit; font-size: 16px; padding: 8px; border: 1px solid var(--line); border-radius: 8px; }
+.composer .pm .ProseMirror { margin-top: 4px; font-size: 16px; padding: 8px; border: 1px solid var(--line); border-radius: 8px; background: #fff; min-height: 3.2em; color: #1d1c1a; outline: none; }
+.composer .pm .ProseMirror p { margin: 0; text-align: start; }

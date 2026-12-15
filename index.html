@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RTL bug showcase</title>
+</head>
+<body>
+  <header class="top">
+    <h1>RTL bug showcase for Claude interfaces</h1>
+    <p class="lead">Each case is shown four ways. Under each paragraph: the on-screen word order, left to right
+      (Arabic and Hebrew words replaced by labels). The ≠ mark: the order differs from the «With the fix» column.</p>
+    <div id="summary" class="summary"></div>
+    <div class="tools">
+      <button id="clip" type="button">Clipboard check for «With the fix»</button>
+      <span id="clip-out"></span>
+    </div>
+    <label class="own">
+      <span>Your own text (each line is a separate paragraph):</span>
+      <textarea id="own" rows="3" dir="auto" placeholder="Paste a paragraph of mixed text here"></textarea>
+    </label>
+  </header>
+  <div class="cols-head" id="cols-head"></div>
+  <main id="app"></main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

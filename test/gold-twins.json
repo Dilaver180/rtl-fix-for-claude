@@ -1,0 +1,478 @@
+[
+ {
+  "id": "tw-ar-01a",
+  "dir": "rtl",
+  "units": [
+   { "text": "Vue", "dir": "ltr" },
+   { "text": "React", "dir": "ltr" },
+   { "text": "React", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "The phrase is Arabic even though it begins with Latin. Three separate names; the Arabic question mark and comma are frame marks, the question mark stands to the left of React."
+ },
+ {
+  "id": "tw-ar-01b",
+  "dir": "rtl",
+  "units": [
+   { "text": "Vue", "dir": "ltr" },
+   { "text": "React", "dir": "ltr" },
+   { "text": "React", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "Same as in «a»: the Latin «?» after React ends the Arabic question, it is a frame mark and stands to the left of the name; the comma after the Arabic word is also the frame."
+ },
+ {
+  "id": "tw-ar-02a",
+  "dir": "rtl",
+  "units": [
+   { "text": "useEffect", "dir": "ltr" },
+   { "text": "useState", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "An Arabic question with two identifiers; the question mark at the end is a mark of the Arabic phrase, it stands at the left edge, after useState."
+ },
+ {
+  "id": "tw-ar-02b",
+  "dir": "rtl",
+  "units": [
+   { "text": "useEffect", "dir": "ltr" },
+   { "text": "useState", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "As in «a»: the Latin «?» at the end is a mark of the Arabic question (the frame), it must stand to the left of useState, not to the right of it."
+ },
+ {
+  "id": "tw-ar-03a",
+  "dir": "rtl",
+  "units": [
+   { "text": "Django", "dir": "ltr" },
+   { "text": "Flask", "dir": "ltr" },
+   { "text": "FastAPI", "dir": "ltr" },
+   { "text": "Python", "dir": "ltr" }
+  ],
+  "uncertain": true,
+  "why": "The Arabic comma between the names is a mark of the Arabic phrase, so Django and Flask are separate inserts and the list runs right to left. A single insert «Django، Flask» is also acceptable (this is how the standard algorithm lays it out). Both variants read in the same order (the list in the order of the names), only the on-screen layout differs. The semicolon and the final period are the frame."
+ },
+ {
+  "id": "tw-ar-03b",
+  "dir": "rtl",
+  "units": [
+   { "text": "Django, Flask", "dir": "ltr" },
+   { "text": "FastAPI", "dir": "ltr" },
+   { "text": "Python", "dir": "ltr" }
+  ],
+  "uncertain": true,
+  "why": "A Latin comma between two Latin names belongs to the Latin text (§6, item 5): «Django, Flask» is one insert. Two separate inserts, as in «a», are also acceptable. Both variants read in the same order (the list in the order of the names), only the on-screen layout differs. The «;» before the Arabic word and the final period are the frame."
+ },
+ {
+  "id": "tw-ar-04a",
+  "dir": "rtl",
+  "units": [
+   { "text": "settings.json", "dir": "ltr" },
+   { "text": "\"direction\": \"rtl\"", "dir": "ltr" },
+   { "text": "VS Code", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "An Arabic instruction; a file name, a whole line of code with its own quotes and colon, and a two-word name. The Arabic comma and semicolon and the final period are the frame."
+ },
+ {
+  "id": "tw-ar-04b",
+  "dir": "rtl",
+  "units": [
+   { "text": "settings.json", "dir": "ltr" },
+   { "text": "\"direction\": \"rtl\"", "dir": "ltr" },
+   { "text": "VS Code", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "As in «a»: the Latin «,» and «;» stand before an Arabic word, so they are marks of the Arabic phrase (the frame), not of the file name or the code."
+ },
+ {
+  "id": "tw-ar-05a",
+  "dir": "rtl",
+  "units": [
+   { "text": "API", "dir": "ltr" },
+   { "text": "GET", "dir": "ltr" },
+   { "text": "POST", "dir": "ltr" },
+   { "text": "PUT", "dir": "ltr" },
+   { "text": "DELETE", "dir": "ltr" },
+   { "text": "PATCH", "dir": "ltr" }
+  ],
+  "uncertain": true,
+  "why": "The Arabic commas in parentheses are marks of the Arabic phrase: four separate names, the list runs right to left, the parentheses stay in the frame. A single insert with the parentheses, as in «b», is also acceptable. Both variants read in the same order (the list in the order of the names), only the on-screen layout differs."
+ },
+ {
+  "id": "tw-ar-05b",
+  "dir": "rtl",
+  "units": [
+   { "text": "API", "dir": "ltr" },
+   { "text": "(GET, POST, PUT, DELETE)", "dir": "ltr" },
+   { "text": "PATCH", "dir": "ltr" }
+  ],
+  "uncertain": true,
+  "why": "The Latin commas between Latin names are part of the Latin list (§6, item 5), and the insert takes its parentheses with it (item 9). Four separate inserts, as in «a», are also acceptable. Both variants read in the same order (the list in the order of the names), only the on-screen layout differs. The «;» after the parenthesis is the frame."
+ },
+ {
+  "id": "tw-ar-06a",
+  "dir": "rtl",
+  "units": [
+   { "text": "main.py", "dir": "ltr" },
+   { "text": "requests", "dir": "ltr" },
+   { "text": "(venv)", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "An Arabic paragraph; the number 42 stands between Arabic words, so it stays in the flow. A file name, a package name and a word in parentheses (with the parentheses). All punctuation is the frame, the question mark is at the left edge."
+ },
+ {
+  "id": "tw-ar-06b",
+  "dir": "rtl",
+  "units": [
+   { "text": "main.py", "dir": "ltr" },
+   { "text": "requests", "dir": "ltr" },
+   { "text": "(venv)", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "As in «a»: the Latin «;», «,» and «?» come before Arabic text or end an Arabic question, so they are the frame; the «?» stands to the left of the parenthesis."
+ },
+ {
+  "id": "tw-fa-01a",
+  "dir": "rtl",
+  "units": [
+   { "text": "Next.js", "dir": "ltr" },
+   { "text": "Remix", "dir": "ltr" },
+   { "text": "Astro", "dir": "ltr" },
+   { "text": "Next.js", "dir": "ltr" },
+   { "text": "SSR", "dir": "ltr" }
+  ],
+  "uncertain": true,
+  "why": "The phrase is Persian even though it begins with a Latin list. The Persian comma is a frame mark: Next.js and Remix are separate, the list runs right to left. A single insert «Next.js، Remix» is also acceptable. Both variants read in the same order (the list in the order of the names), only the on-screen layout differs. The question mark and the semicolon are the frame."
+ },
+ {
+  "id": "tw-fa-01b",
+  "dir": "rtl",
+  "units": [
+   { "text": "Next.js, Remix", "dir": "ltr" },
+   { "text": "Astro", "dir": "ltr" },
+   { "text": "Next.js", "dir": "ltr" },
+   { "text": "SSR", "dir": "ltr" }
+  ],
+  "uncertain": true,
+  "why": "A Latin comma between two Latin names is part of the Latin text (§6, item 5): one insert. Two separate ones, as in «a», are also acceptable. Both variants read in the same order (the list in the order of the names), only the on-screen layout differs. The «?» after Astro and the «;» after the verb are marks of the Persian phrase."
+ },
+ {
+  "id": "tw-fa-02a",
+  "dir": "rtl",
+  "units": [
+   { "text": "«Permission denied»", "dir": "ltr" },
+   { "text": "logs", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "A Persian paragraph; the guillemets contain only Latin, so the insert takes its pair with it (§6, item 9). The semicolon is the frame."
+ },
+ {
+  "id": "tw-fa-02b",
+  "dir": "rtl",
+  "units": [
+   { "text": "\"Permission denied\"", "dir": "ltr" },
+   { "text": "logs", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "As in «a», but with straight quotes: they are not mirrored, so they must all the more stay inside the insert. The «;» after the Persian word is the frame."
+ },
+ {
+  "id": "tw-fa-03a",
+  "dir": "rtl",
+  "units": [
+   { "text": "tsconfig.json", "dir": "ltr" },
+   { "text": "«jsconfig.json»", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "A Persian question; a file name and a second name, each with its own guillemets. The question mark is a mark of the Persian phrase, it stands at the left edge, after the quote."
+ },
+ {
+  "id": "tw-fa-03b",
+  "dir": "rtl",
+  "units": [
+   { "text": "tsconfig.json", "dir": "ltr" },
+   { "text": "\"jsconfig.json\"", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "As in «a»: the Latin «?» ends the Persian question, it is outside the insert and to the left of the closing quote; the comma after the first word is the frame."
+ },
+ {
+  "id": "tw-ur-01a",
+  "dir": "rtl",
+  "units": [
+   { "text": "Python", "dir": "ltr" },
+   { "text": "venv", "dir": "ltr" },
+   { "text": "Conda", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "An Urdu paragraph; three separate Latin words with Urdu words between them. The comma, the semicolon and the Urdu full stop are the frame."
+ },
+ {
+  "id": "tw-ur-01b",
+  "dir": "rtl",
+  "units": [
+   { "text": "Python", "dir": "ltr" },
+   { "text": "venv", "dir": "ltr" },
+   { "text": "Conda", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "As in «a»: the «;» after Conda stands before the Urdu text, it is a frame mark, to the left of the word; the final Latin period is at the left edge."
+ },
+ {
+  "id": "tw-ur-02a",
+  "dir": "rtl",
+  "units": [
+   { "text": "npm install", "dir": "ltr" },
+   { "text": "npm start", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "An Urdu question; two commands, each of two words, are one insert. The question mark is the frame, at the left edge after the command."
+ },
+ {
+  "id": "tw-ur-02b",
+  "dir": "rtl",
+  "units": [
+   { "text": "npm install", "dir": "ltr" },
+   { "text": "npm start", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "As in «a»: the Latin «?» ends the Urdu question, it is outside the command and to the left of it."
+ },
+ {
+  "id": "tw-ur-03a",
+  "dir": "rtl",
+  "units": [
+   { "text": "config.yaml", "dir": "ltr" },
+   { "text": "config.yml", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "An Urdu paragraph; two file names. The Urdu full stop after the second name ends the sentence, it is the frame."
+ },
+ {
+  "id": "tw-ur-03b",
+  "dir": "rtl",
+  "units": [
+   { "text": "config.yaml", "dir": "ltr" },
+   { "text": "config.yml", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "As in «a»: the period after «config.yml» ends the Urdu sentence and is not part of the name; it is outside the insert and stands to the left of the file name."
+ },
+ {
+  "id": "tw-he-01a",
+  "dir": "rtl",
+  "units": [
+   { "text": "QA", "dir": "ltr" },
+   { "text": "Safari 17", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "A Hebrew paragraph; a Latin abbreviation and a name with a version number. The prefix with a maqaf and the comma are the frame, the gershayim are part of the Hebrew word."
+ },
+ {
+  "id": "tw-he-01b",
+  "dir": "rtl",
+  "units": [
+   { "text": "QA", "dir": "ltr" },
+   { "text": "Safari 17", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "As in «a»: the straight quote inside the Hebrew abbreviation is not a quotation mark, it has no pair; the hyphen after the prefix stays outside the inserts."
+ },
+ {
+  "id": "tw-he-02a",
+  "dir": "rtl",
+  "units": [
+   { "text": "React", "dir": "ltr" },
+   { "text": "Vite", "dir": "ltr" },
+   { "text": "Vitest", "dir": "ltr" }
+  ],
+  "uncertain": true,
+  "why": "The parenthesis is opened by a Hebrew phrase and ends with a Hebrew abbreviation, so it is in the frame. In a Hebrew frame commas do not extend an insert (§6, item 5): three names, the list runs right to left, with «etc.» last. A single insert «React, Vite, Vitest» is also acceptable (this is how the standard algorithm lays it out): the reading order is the same."
+ },
+ {
+  "id": "tw-he-02b",
+  "dir": "rtl",
+  "units": [
+   { "text": "React", "dir": "ltr" },
+   { "text": "Vite", "dir": "ltr" },
+   { "text": "Vitest", "dir": "ltr" }
+  ],
+  "uncertain": true,
+  "why": "As in «a»: the apostrophe at the end of the Hebrew abbreviation is part of the word, not a closing quote. The same uncertainty: three inserts or one «React, Vite, Vitest»."
+ },
+ {
+  "id": "tw-he-03a",
+  "dir": "rtl",
+  "units": [
+   { "text": "Premium", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "A Hebrew paragraph; one Latin word after a prefix with a maqaf. The number 79 and the abbreviations with gershayim stay in the paragraph's flow."
+ },
+ {
+  "id": "tw-he-03b",
+  "dir": "rtl",
+  "units": [
+   { "text": "Premium", "dir": "ltr" }
+  ],
+  "uncertain": false,
+  "why": "As in «a»: the two straight quotes sit inside two different Hebrew abbreviations, they are not a pair around a piece of text; there is one insert."
+ },
+ {
+  "id": "tw-ru-01a",
+  "dir": "ltr",
+  "units": [
+   { "text": "«كيف حالك؟»", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "A Russian phrase; the Arabic quotation is one insert together with the guillemets and its own question mark (which stands to the left of the Arabic words). The comma after the guillemet is the frame."
+ },
+ {
+  "id": "tw-ru-01b",
+  "dir": "ltr",
+  "units": [
+   { "text": "«كيف حالك?»", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "As in «a»: the Latin «?» ends the Arabic question, it is inside the insert and must stand to the left of the Arabic words, not to the right of them."
+ },
+ {
+  "id": "tw-ru-02a",
+  "dir": "ltr",
+  "units": [
+   { "text": "كتب", "dir": "rtl" },
+   { "text": "كاتب", "dir": "rtl" },
+   { "text": "مكتبة", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "A Russian phrase; three separate Arabic words. The semicolon, although typed in the Arabic layout, divides the Russian sentence — it is a frame mark and stands to the right of the word; the final period is the frame."
+ },
+ {
+  "id": "tw-ru-02b",
+  "dir": "ltr",
+  "units": [
+   { "text": "كتب", "dir": "rtl" },
+   { "text": "كاتب", "dir": "rtl" },
+   { "text": "مكتبة", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "As in «a»: the «;» after the Arabic word is a mark of the Russian phrase and stands to the right of the word."
+ },
+ {
+  "id": "tw-ru-03a",
+  "dir": "ltr",
+  "units": [
+   { "text": "\"هل يمكنك المساعدة؟\"", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "An English phrase; the Arabic quotation is one insert together with the straight quotes and its own question mark."
+ },
+ {
+  "id": "tw-ru-03b",
+  "dir": "ltr",
+  "units": [
+   { "text": "\"هل يمكنك المساعدة?\"", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "As in «a»: the Latin «?» ends the Arabic question — inside the insert, to the left of the Arabic words, before the left quote."
+ },
+ {
+  "id": "tw-ru-04a",
+  "dir": "ltr",
+  "units": [
+   { "text": "تأكيد", "dir": "rtl" },
+   { "text": "موافق", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "An English phrase; two separate Arabic words. The comma, although Arabic, divides the English sentence — it is the frame and stands to the right of the first word; the final period is the frame."
+ },
+ {
+  "id": "tw-ru-04b",
+  "dir": "ltr",
+  "units": [
+   { "text": "تأكيد", "dir": "rtl" },
+   { "text": "موافق", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "As in «a»: the comma after the Arabic word is a mark of the English phrase, to the right of the word."
+ },
+ {
+  "id": "tw-ru-05a",
+  "dir": "ltr",
+  "units": [
+   { "text": "«أين المحطة؟»", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "A Russian phrase («по-арабски —» (in Arabic —) links the parts, this is not a dictionary line); the Arabic quotation at the end is one insert with guillemets and its own question mark. The Russian quotation at the beginning is the frame."
+ },
+ {
+  "id": "tw-ru-05b",
+  "dir": "ltr",
+  "units": [
+   { "text": "«أين المحطة?»", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "As in «a»: the Latin «?» ends the Arabic question — inside the insert, to the left of the Arabic words."
+ },
+ {
+  "id": "tw-num-01a",
+  "dir": "rtl",
+  "units": [],
+  "uncertain": false,
+  "why": "An Arabic paragraph with no Latin: there are no inserts. The «surah:ayah» reference in Arabic-Indic digits reads as one number left to right (the surah to the left of the colon); the parentheses and the comma are the frame."
+ },
+ {
+  "id": "tw-num-01b",
+  "dir": "rtl",
+  "units": [],
+  "uncertain": false,
+  "why": "As in «a»: European digits in an Arabic paragraph stay in the flow; «2:255» stands as a whole, the surah to the left of the colon, 256 before the final period."
+ },
+ {
+  "id": "tw-num-02a",
+  "dir": "rtl",
+  "units": [],
+  "uncertain": false,
+  "why": "An Arabic paragraph with no Latin: there are no inserts. A date with slashes is a single unit, the day on the left; the comma after it is the frame, to the left of the date."
+ },
+ {
+  "id": "tw-num-02b",
+  "dir": "rtl",
+  "units": [],
+  "uncertain": false,
+  "why": "As in «a»: a date in European digits stays in the paragraph's flow, as a single unit (the day on the left); the lone digit 3 is between Arabic words."
+ },
+ {
+  "id": "tw-num-03a",
+  "dir": "rtl",
+  "units": [],
+  "uncertain": false,
+  "why": "A Persian paragraph with no Latin: there are no inserts. A range with an en dash runs in the reading direction, right to left: 5 on the right, 7 on the left — this is the convention in Persian typesetting; it does not need to be isolated left to right."
+ },
+ {
+  "id": "tw-num-03b",
+  "dir": "rtl",
+  "units": [],
+  "uncertain": true,
+  "why": "As in «a», the range stays in the flow: 5 on the right, 7 on the left (the same decision as for fa-03). Uncertainty: with European digits some readers expect a left-to-right «5–7», which would need an LTR insert, but then the twin with Persian digits would diverge from it."
+ },
+ {
+  "id": "tw-num-04a",
+  "dir": "ltr",
+  "units": [
+   { "text": "٤٥", "dir": "rtl" },
+   { "text": "١٤٤٧", "dir": "rtl" }
+  ],
+  "uncertain": false,
+  "why": "A Russian phrase; numbers in Arabic-Indic digits are RTL inserts (§6, item 8). On screen it looks the same as without inserts: the digits inside a number run left to right. The European range is the frame."
+ },
+ {
+  "id": "tw-num-04b",
+  "dir": "ltr",
+  "units": [],
+  "uncertain": false,
+  "why": "A Russian phrase with European numbers: there are no inserts. It looks the same as «a», only the digit shapes differ."
+ }
+]

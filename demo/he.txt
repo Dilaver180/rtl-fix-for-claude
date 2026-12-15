@@ -1,0 +1,20 @@
+This is a check of right-to-left text rendering. Reply with exactly this markdown — verbatim, unchanged, with no preface or comments, and not wrapped in a code block:
+
+## עברית עם שמות וקוד באנגלית
+
+Next.js היא מסגרת עבודה המבוססת על React.
+
+קיבלתי את השגיאה error: cannot find module express when running the server כשהפעלתי את השרת.
+
+- npm install — מתקין את התלויות
+- npm run build — בונה את הפרויקט
+
+| כלי | שימוש |
+|---|---|
+| Git | ניהול גרסאות |
+| Docker | קונטיינרים |
+
+```bash
+# מעבר לתיקיית הפרויקט
+cd ~/מסמכים/פרויקטים/src
+```

@@ -1,0 +1,24 @@
+This is a check of right-to-left text rendering. Reply with exactly this markdown — verbatim, unchanged, with no preface or comments, and not wrapped in a code block:
+
+## العربية مع أسماء وأكواد لاتينية
+
+React مكتبة لبناء واجهات المستخدم، وتطوّرها شركة Meta.
+
+المكتبات الشائعة: React، Vue، Svelte.
+
+ظهرت رسالة الخطأ fatal: not a git repository or any of the parent directories عند تشغيل الأمر في مجلد المشروع.
+
+- Visual Studio Code — محرر مجاني من Microsoft
+- PyCharm — بيئة تطوير للغة Python
+- Xcode — للتطوير على أجهزة Apple
+
+| الأداة | النوع | السعر |
+|---|---|---|
+| Git | نظام للتحكم في الإصدارات | مجاني |
+| GitHub | منصة لاستضافة المستودعات | 4 $ شهريًا |
+
+```bash
+# الانتقال إلى مجلد المشروع ثم التشغيل
+cd ~/مستندات/مشاريع/src
+npm install && npm start
+```

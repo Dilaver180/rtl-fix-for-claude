@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini chat: RTL before and after</title>
+</head>
+<body>
+  <header class="top">
+    <h1>Mini chat: as now and with the fix</h1>
+    <p class="lead">The same conversation in markdown. Left: the claude.ai rules as measured on 11 Dec 2026
+      (dir from the first letter of each paragraph; a list is judged by its first item). Right: the plugin <code>rehype-bidi</code>.</p>
+    <div class="tools">
+      <span>Column width:</span>
+      <button data-w="360" type="button">360</button>
+      <button data-w="520" type="button">520</button>
+      <button data-w="720" type="button">720</button>
+      <button data-w="" type="button">full width</button>
+      <button id="stream" type="button">Replay typing of the last reply</button>
+      <button id="clip" type="button">Clipboard check (with the fix)</button>
+      <span id="out"></span>
+    </div>
+  </header>
+  <main class="sides">
+    <section class="side" data-mode="now">
+      <h2>As now (claude.ai)</h2>
+      <div class="chat"></div>
+      <label class="composer"><span dir="auto">Composer as now: direction from the UI language (always LTR in Desktop)</span>
+        <textarea dir="ltr" rows="3"></textarea>
+      </label>
+    </section>
+    <section class="side" data-mode="fix">
+      <h2>With the fix</h2>
+      <div class="chat"></div>
+      <div class="composer"><span dir="auto">Composer on ProseMirror (like TipTap in claude.ai) with the pm-bidi plugin:
+        paragraph direction and isolated inserts are decorations; the text is not changed.</span>
+        <div class="pm"></div>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="/src/chat.js"></script>
+</body>
+</html>

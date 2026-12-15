@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "vite --port 5173 --strictPort",
     "build": "vite build",
-    "test": "node test/run.mjs && node test/plugin.mjs && node test/noharm.mjs && node test/react-safety.mjs && node test/regressions.mjs",
+    "test": "node test/run.mjs && node test/plugin.mjs && node test/noharm.mjs && node test/react-safety.mjs && node test/regressions.mjs && node test/properties.mjs",
     "shots": "node test/shots.mjs",
     "build:userscript": "node userscript/build.mjs",
     "build:extension": "node extension/build.mjs"

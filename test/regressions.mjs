@@ -282,6 +282,28 @@ for (const ui of ['ru', 'en', 'ar']) {
 }
 for (const ui of ['ru', 'en'])
   check("a glossary item «A1 — Book» in an English answer stays LTR (" + ui + ")", /<li dir="ltr"><bdi[^>]*>كتاب/.test(toHtml('An English answer.\n\n- كتاب — Book\n- قلم — Pen', ui)));
+// File names and identifiers do not vote (NAMES), and only a block clear about its own direction passes a hint on (clearDir).
+// Before: a Hebrew sentence with three file names went LTR and took the numbered list below it along; an Arabic or Hebrew
+// sentence with two file names in an English answer went LTR.
+const dirs = (m, ui, tags = 'p|li') => [...toHtml(m, ui).matchAll(new RegExp(`<(?:${tags}) dir="(rtl|ltr)"`, 'g'))].map(x => x[1]).join(' ');
+for (const ui of ['en', 'ru', 'ar', 'he']) {
+  const he = dirs('Docker הוא כלי לניהול קונטיינרים.\n\nהקבצים index.html, style.css ו-app.js נמצאים בתיקייה src.\n\n'
+    + '1. התקינו את Node.js בגרסה 20\n2. הריצו `npm install`\n3. Restart the server אם צריך', ui);
+  check("a Hebrew answer with file names: the paragraph and the list below it are RTL (" + ui + ")", he === 'rtl rtl rtl rtl rtl', ` — ${he}`);
+  for (const t of ['הקובץ index.html הוא הדף הראשי, ו-app.js מטפל בלוגיקה.', 'شغّل server.js ثم افتح index.html في المتصفح.']) {
+    const got = dirs(`Translation:\n\n${t}\n\nDone.`, ui);
+    check("an RTL sentence with file names in an English answer is RTL (" + ui + "): " + t, got === 'ltr rtl ltr', ` — ${got}`);
+  }
+  // The paragraph with an unquoted command is decided by a weak majority: it must not turn the list after it.
+  const list = dirs('Docker הוא כלי לניהול קונטיינרים.\n\nהריצו npm run build ואז npm start.\n\n'
+    + '1. התקינו את Node.js בגרסה 20\n2. Restart the server אם צריך\n3. בדקו את הלוגים', ui, 'li');
+  check("a doubtful paragraph passes no hint: the Hebrew list after it stays RTL (" + ui + ")", list === 'rtl rtl rtl', ` — ${list}`);
+  // And names do not turn left-to-right lines.
+  const en = dirs('The files index.html and app.js contain the word مرحبا.\n\n1. Open the file\n2. Save it', ui);
+  check("file names in an English line with an RTL word keep the answer LTR (" + ui + ")", en === 'ltr ltr ltr', ` — ${en}`);
+  const ru = dirs('Используйте useState и useEffect; слово كتاب храните в i18n/ar.json.', ui);
+  check("identifiers in a Russian line with an RTL word keep it LTR (" + ui + ")", ru === 'ltr', ` — ${ru}`);
+}
 {
   const ctl = String.fromCodePoint(0x202E);
   const { r: h, ms } = timed(() => toHtml('```\n' + ('a' + ctl).repeat(5000) + '\n```'));

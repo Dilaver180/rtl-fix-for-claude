@@ -88,6 +88,7 @@
 	var LTR_RUN = new RegExp(`${LTR_HEAD}(?:${LL}|\\p{M}|[0-9]|${SUPSUB}|${JOIN_L}+(?=${LL}|[0-9]))*(?:\\(\\)|\\[\\])?`, "gu");
 	var LTR_RUN_AR = new RegExp(`${LTR_HEAD}(?:${LL}|\\p{M}|[0-9]|${SUPSUB}|${JOIN_L_AR}+(?=${LL}|[0-9]))*(?:\\(\\)|\\[\\])?`, "gu");
 	var PROT_SRC = String.raw`\x60[^\x60\n]+\x60|\$(?=[^\s$])[^$\n\p{scx=Arabic}\p{scx=Hebrew}]*[^\s$\p{scx=Arabic}\p{scx=Hebrew}]\$(?![0-9]|${LL})|https?:\/\/(?:\((?:[^\s()]|\([^\s()]*\))*\)|\((?!(?:[^\s()]|\([^\s()]*\))*\))|\)(?=[^\s()<>.,;:!?…»”'"\u061F\u060C\u061B\u06D4])|[^\s()])*(?:\((?:[^\s()]|\([^\s()]*\))*\)|[^\s().,;:!?…»”'"\u061F\u060C\u061B\u06D4])`;
+	var NAMES = /(?<![\p{L}\p{N}.])(?:(?=[A-Za-z0-9_./]*[A-Za-z])[A-Za-z0-9]+(?:[._/][A-Za-z0-9]+)+|\.[A-Za-z][A-Za-z0-9]*|[A-Za-z]*[a-z][A-Z][A-Za-z0-9]*)(?![\p{L}\p{N}])/gu;
 	var PROTECTED_RE_ONE = new RegExp("^(?:" + PROT_SRC + ")$", "u");
 	var PROTECTED = new RegExp(PROT_SRC, "gu");
 	var GERSH = String.raw`(?<=\p{sc=Hebrew})"(?=\p{sc=Hebrew})`;
@@ -257,30 +258,46 @@
 		const lead = text.match(LEAD_MARK);
 		if (lead) return lead[1].codePointAt(0) === 8206 ? "ltr" : "rtl";
 		const noCode = text.replace(PROTECTED, " ").replace(ISOLATED, " ");
-		const noRefs = noCode.replace(BRACKETED, " ");
+		const noCodeN = noCode.replace(NAMES, " ");
+		const noRefs = noCodeN.replace(BRACKETED, " ");
 		const frame = noRefs.replace(QUOTED, " ");
 		let { r, l } = countFrame(frame);
 		if (r + l === 0) ({r, l} = countFrame(noRefs));
+		if (r + l === 0) ({r, l} = countFrame(noCodeN));
 		if (r + l === 0) ({r, l} = countFrame(noCode));
 		if (r + l === 0) return context ?? fallback;
-		if (context && rd.script?.test(noCode) && glossaryLine(noCode)) return fallback;
+		const gloss = glossaryLine(/\p{L}/u.test(noCodeN) ? noCodeN : noCode);
+		if (context && rd.script?.test(noCode) && gloss) return fallback;
 		if (context) {
-			const all = countDir(noCode);
+			const all = countDir(/\p{L}/u.test(noCodeN) ? noCodeN : noCode);
 			if ((context === "ltr" ? all.l : all.r) === 0 && (context === "ltr" ? all.r : all.l) > 0) return context === "ltr" ? "rtl" : "ltr";
 			if ((context === "rtl" || /\u{061F}[^\p{L}\p{N}]*$/u.test(frame)) && rtlWithNames(frame)) return "rtl";
 			const against = context === "ltr" ? r : l;
 			if (against >= CTX_MIN && against >= CTX_FLIP * (context === "ltr" ? l : r)) return context === "ltr" ? "rtl" : "ltr";
 			const w = countWords(frame), wa = context === "ltr" ? w.r : w.l, wp = context === "ltr" ? w.l : w.r;
-			if (wa >= CTX_WORDS_MIN && wa >= CTX_WORDS * wp && !glossaryLine(noCode)) return context === "ltr" ? "rtl" : "ltr";
+			if (wa >= CTX_WORDS_MIN && wa >= CTX_WORDS * wp && !gloss) return context === "ltr" ? "rtl" : "ltr";
 			return context;
 		}
-		if (glossaryLine(noCode)) return fallback;
+		if (gloss) return fallback;
 		if (rtlWithNames(frame)) return "rtl";
 		const big = Math.max(r, l), small = Math.min(r, l);
 		const w = countWords(frame), byWords = w.r > w.l ? "rtl" : w.l > w.r ? "ltr" : null;
 		if (small && byWords && byWords !== (r > l ? "rtl" : "ltr")) return firstLetterDir(frame) ?? firstLetterDir(noRefs) ?? fallback;
 		if (small === 0 || big / small >= WEAK) return r > l ? "rtl" : "ltr";
 		return firstLetterDir(frame) ?? firstLetterDir(noRefs) ?? fallback;
+	}
+	/** Whether a block's own direction is clear enough to be a hint for its neighbours: decided without context, with one script
+	* outweighing the other at least 3 to 1 by letters (names, code, quotes and references left out), or a block in one script only.
+	* A block decided by a weak majority, by its first letter or by its neighbours passes no hint on: one doubtful block must not
+	* turn the blocks after it (a Hebrew paragraph turned LTR took the numbered list below it along). */
+	function clearDir(text, fallback = "ltr") {
+		const rd = typeof fallback === "string" ? { dir: fallback } : fallback;
+		if (text.match(LEAD_MARK)) return true;
+		const { r, l } = countFrame(text.replace(PROTECTED, " ").replace(ISOLATED, " ").replace(NAMES, " ").replace(BRACKETED, " ").replace(QUOTED, " "));
+		if (r + l === 0) return false;
+		if (paragraphDir(text, rd, null) !== (r > l ? "rtl" : "ltr")) return false;
+		const big = Math.max(r, l), small = Math.min(r, l);
+		return small === 0 || big >= CTX_FLIP * small;
 	}
 	function arabicScriptFrame(text) {
 		let a = 0, other = 0;
@@ -718,7 +735,7 @@
 				};
 				if (BLOCKS.has(t)) {
 					const d = block(ch, prev, p);
-					if (!own(ch, d)) prev = d;
+					if (!own(ch, d) && sure(ch, d)) prev = d;
 					return;
 				}
 				if (t === "ul" || t === "ol") {
@@ -737,6 +754,13 @@
 				container(ch, prev, p);
 			});
 			return prev;
+		}
+		function sure(el, d) {
+			const x0 = inlineText(el, false), x = /\p{L}/u.test(x0) ? x0 : inlineText(el, true);
+			return clearDir(x, options.fallback ? {
+				...rd,
+				dir: options.fallback
+			} : rd) && dirOf(x, null) === d;
 		}
 		function nextBlockDir(kids, i) {
 			for (let j = i + 1; j < kids.length; j++) {

@@ -10,7 +10,7 @@
 //  - Each top-level isolate stays whole when lines wrap (class="bidi-block"); punctuation right after it goes into <span class="bidi-tail"> (CSS: rtl-fix.css).
 //  - Inline code gets dir="ltr"; code blocks are always dir="ltr".
 //  - While a reply is streaming, a block's direction is locked once settled (the lock option).
-import { paragraphDir, segment, reader, isolateRanges, rtlRunsIn, readerLine } from './rtl-fix.mjs';
+import { paragraphDir, segment, reader, isolateRanges, rtlRunsIn, readerLine, clearDir } from './rtl-fix.mjs';
 
 const BLOCKS = new Set(['p', 'li', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'td', 'th', 'dt', 'dd', 'figcaption', 'summary']);
 const NESTED_BLOCKS = new Set(['p', 'ul', 'ol', 'pre', 'table', 'blockquote', 'div', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'hr', 'dl']);
@@ -91,7 +91,8 @@ export default function rehypeBidi(options = {}) {
       // Only when the reader's rule changed the direction, i.e. a reader of the other direction would get another one: an Arabic
       // list «React: A1 A2 A3» is Arabic by its own letters and stays a hint.
       const own = (n, d) => { const x0 = inlineText(n, false), x = /\p{L}/u.test(x0) ? x0 : inlineText(n, true); return readerLine(x) && dirOf(x, prev, true) !== d; };
-      if (BLOCKS.has(t)) { const d = block(ch, prev, p); if (!own(ch, d)) prev = d; return; }
+      // Only a block with a clear direction of its own is a hint for the next one (clearDir): a doubtful block keeps the hint it got.
+      if (BLOCKS.has(t)) { const d = block(ch, prev, p); if (!own(ch, d) && sure(ch, d)) prev = d; return; }
       if (t === 'ul' || t === 'ol') {
         const d = list(ch, prev, p), items = (ch.children || []).filter(li => tag(li) === 'li');
         if (!items.length || !items.every(li => own(li, (li.properties || {}).dir))) prev = d;
@@ -102,6 +103,12 @@ export default function rehypeBidi(options = {}) {
       container(ch, prev, p);
     });
     return prev;
+  }
+
+  // A block's direction is passed on as a hint only when the block is clear about it by itself; with no hint so far it starts one.
+  function sure(el, d) {
+    const x0 = inlineText(el, false), x = /\p{L}/u.test(x0) ? x0 : inlineText(el, true);
+    return clearDir(x, options.fallback ? { ...rd, dir: options.fallback } : rd) && dirOf(x, null) === d;
   }
 
   // For a heading: the own direction of the next block with text, ignoring hints from neighbours.

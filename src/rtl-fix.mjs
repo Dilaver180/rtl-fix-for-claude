@@ -159,6 +159,12 @@ const LTR_RUN_AR = new RegExp(`${LTR_HEAD}(?:${LL}|\\p{M}|[0-9]|${SUPSUB}|${JOIN
 const PROT_SRC = String.raw`\x60[^\x60\n]+\x60|\$(?=[^\s$])[^$\n\p{scx=Arabic}\p{scx=Hebrew}]*[^\s$\p{scx=Arabic}\p{scx=Hebrew}]\$(?![0-9]|${LL})|https?:\/\/(?:\((?:[^\s()]|\([^\s()]*\))*\)|\((?!(?:[^\s()]|\([^\s()]*\))*\))|\)(?=[^\s()<>.,;:!?…»”'"\u061F\u060C\u061B\u06D4])|[^\s()])*(?:\((?:[^\s()]|\([^\s()]*\))*\)|[^\s().,;:!?…»”'"\u061F\u060C\u061B\u06D4])`;
 // No letter after a formula («$HOME/$USER» is not one); in a link, one level of nested brackets
 // («…/A_(B_(C))») and a «)» in the middle when the address goes on after it («…/a)b»), as GFM autolinks do.
+// Names: identifiers that belong to no language, so they never vote on a paragraph's direction (they are still isolated).
+// A Latin token with an inner dot, slash or underscore (index.html, src/app, DATABASE_URL, Node.js), a dotfile (.env), or a
+// lower-to-upper case change inside (useState, JavaScript, macOS). Before, «index.html» counted as two English words:
+// a Hebrew sentence with three file names turned LTR, and «index.js هو الملف الرئيسي.» turned LTR once the name was long enough.
+// One definition for every rule below, instead of a special case per kind of name (test/properties.mjs, P2 and P3).
+export const NAMES = /(?<![\p{L}\p{N}.])(?:(?=[A-Za-z0-9_./]*[A-Za-z])[A-Za-z0-9]+(?:[._/][A-Za-z0-9]+)+|\.[A-Za-z][A-Za-z0-9]*|[A-Za-z]*[a-z][A-Z][A-Za-z0-9]*)(?![\p{L}\p{N}])/gu;
 const PROTECTED_RE_ONE = new RegExp('^(?:' + PROT_SRC + ')$', 'u');   // the whole piece is code, a formula or a link
 const PROTECTED = new RegExp(PROT_SRC, 'gu');
 // Quotes (paired ones only) don't vote: the frame around them sets the paragraph language.
@@ -322,21 +328,26 @@ export function paragraphDir(text, fallback = 'ltr', context = null) {
   // Compared by code point: a bundler prints an escaped bidi mark in a string literal as the raw character.
   if (lead) return lead[1].codePointAt(0) === 0x200E ? 'ltr' : 'rtl';
   const noCode = text.replace(PROTECTED, ' ').replace(ISOLATED, ' ');
-  const noRefs = noCode.replace(BRACKETED, ' ');
+  // Names do not vote: every count below works on the text without them. Only a block made of names alone falls back to them.
+  const noCodeN = noCode.replace(NAMES, ' ');
+  const noRefs = noCodeN.replace(BRACKETED, ' ');
   const frame = noRefs.replace(QUOTED, ' ');
   let { r, l } = countFrame(frame);
   if (r + l === 0) ({ r, l } = countFrame(noRefs));   // the whole paragraph is a quote
-  if (r + l === 0) ({ r, l } = countFrame(noCode));   // everything is in square brackets
+  if (r + l === 0) ({ r, l } = countFrame(noCodeN));  // everything is in square brackets
+  if (r + l === 0) ({ r, l } = countFrame(noCode));   // nothing but names
   if (r + l === 0) return context ?? fallback;
   // A dictionary line in the reader's language («A1 — a post-Almohad man» for an English reader) keeps the reader's
   // order even among neighbours; before this, glossary lines followed the surrounding blocks
   // and gave 12 misses in the "with neighbours" mode.
-  if (context && rd.script?.test(noCode) && glossaryLine(noCode)) return fallback;
+  // The dictionary-line rule reads the text without names too («A1 config.yaml — B» is the same line as «A1 — B»).
+  const gloss = glossaryLine(/\p{L}/u.test(noCodeN) ? noCodeN : noCode);
+  if (context && rd.script?.test(noCode) && gloss) return fallback;
   if (context) {
     // A block written entirely in one script takes its own direction however short it is: «نعم، صحيح.» in a Russian answer is
     // RTL (otherwise the full stop lands on the wrong side), «Yes.» in an Arabic answer is LTR.
     // Quotes count here: «الناس — «people»» is not single-script and follows its neighbours.
-    const all = countDir(noCode);
+    const all = countDir(/\p{L}/u.test(noCodeN) ? noCodeN : noCode);
     if ((context === 'ltr' ? all.l : all.r) === 0 && (context === 'ltr' ? all.r : all.l) > 0) return context === 'ltr' ? 'rtl' : 'ltr';
     // An RTL question with Latin names stays RTL in an RTL context too: a lone block gets its own direction as context, and the
     // 3-to-1 rule below turned «A1 A2 Visual Studio Code؟» back to LTR in the plugin. Among left-to-right
@@ -348,10 +359,10 @@ export function paragraphDir(text, fallback = 'ltr', context = null) {
     // Or a clear majority by words: a Hebrew paragraph with «Next.js» and «TypeScript» in a Russian reply has 8 words
     // to 3 (by letters it's 25 to 16, under 3x). «Svelte لا يستخدم Virtual DOM» in an Arabic list is 3 LTR words to 2: it stays.
     const w = countWords(frame), wa = context === 'ltr' ? w.r : w.l, wp = context === 'ltr' ? w.l : w.r;
-    if (wa >= CTX_WORDS_MIN && wa >= CTX_WORDS * wp && !glossaryLine(noCode)) return context === 'ltr' ? 'rtl' : 'ltr';
+    if (wa >= CTX_WORDS_MIN && wa >= CTX_WORDS * wp && !gloss) return context === 'ltr' ? 'rtl' : 'ltr';
     return context;
   }
-  if (glossaryLine(noCode)) return fallback;                           // two languages side by side: reader's order
+  if (gloss) return fallback;                                          // two languages side by side: reader's order
   // The frame starts with RTL words, and its Latin is only names, four words at most in total: the frame is RTL.
   // «A1 A2 Visual Studio Code؟» and «A1 Visual Studio Code A2 A3؟» came out Latin by letters, though they are Arabic or Persian
   // questions. Cyrillic does not count here: Arabic words followed by a Russian verb and noun have a Russian frame.
@@ -363,6 +374,23 @@ export function paragraphDir(text, fallback = 'ltr', context = null) {
   if (small && byWords && byWords !== (r > l ? 'rtl' : 'ltr')) return firstLetterDir(frame) ?? firstLetterDir(noRefs) ?? fallback;
   if (small === 0 || big / small >= WEAK) return r > l ? 'rtl' : 'ltr';
   return firstLetterDir(frame) ?? firstLetterDir(noRefs) ?? fallback;  // weak majority: the frame's first letter decides
+}
+
+/** Whether a block's own direction is clear enough to be a hint for its neighbours: decided without context, with one script
+ * outweighing the other at least 3 to 1 by letters (names, code, quotes and references left out), or a block in one script only.
+ * A block decided by a weak majority, by its first letter or by its neighbours passes no hint on: one doubtful block must not
+ * turn the blocks after it (a Hebrew paragraph turned LTR took the numbered list below it along). */
+export function clearDir(text, fallback = 'ltr') {
+  const rd = typeof fallback === 'string' ? { dir: fallback } : fallback;
+  if (text.match(LEAD_MARK)) return true;
+  const noCode = text.replace(PROTECTED, ' ').replace(ISOLATED, ' ');
+  const frame = noCode.replace(NAMES, ' ').replace(BRACKETED, ' ').replace(QUOTED, ' ');
+  const { r, l } = countFrame(frame);
+  if (r + l === 0) return false;
+  const dir = paragraphDir(text, rd, null);
+  if (dir !== (r > l ? 'rtl' : 'ltr')) return false;
+  const big = Math.max(r, l), small = Math.min(r, l);
+  return small === 0 || big >= CTX_FLIP * small;
 }
 
 /** Baseline, as claude.ai and HTML dir="auto" behave today: the first strong letter wins, isolates aren't skipped. */

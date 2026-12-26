@@ -7,10 +7,11 @@ import { paragraphDir, reader } from './rtl-fix.mjs';
 import css from './rtl-fix.css?raw';
 
 // Where each site keeps finished replies, user messages and the composer (claude.ai: observed Dec 2026).
+// Reply body: .standard-markdown in the chat, [data-cds="Prose"] on the Code page (claude.ai/code; observed Dec 2026).
 // A new site is one entry. watch lists the attributes whose change marks a reply as finished.
 export const SITES = {
   'claude.ai': {
-    replies: '[data-testid="assistant-message"][data-is-streaming="false"] .standard-markdown',
+    replies: '[data-testid="assistant-message"][data-is-streaming="false"] :is(.standard-markdown, [data-cds="Prose"])',
     user: '[data-testid="user-message"]',
     composer: '.ProseMirror',
     watch: ['data-is-streaming'],

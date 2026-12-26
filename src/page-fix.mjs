@@ -7,14 +7,16 @@ import { paragraphDir, reader } from './rtl-fix.mjs';
 import css from './rtl-fix.css?raw';
 
 // Where each site keeps finished replies, user messages and the composer (claude.ai: observed Dec 2026).
-// Reply body: .standard-markdown in the chat, [data-cds="Prose"] on the Code page (claude.ai/code; observed Dec 2026).
+// Reply body: .standard-markdown in the chat; [data-cds="Prose"] on the Code page (claude.ai/code), where the transcript row
+// tells what is finished: a long reply is split into parts, and the parts have no data-is-streaming (observed Dec 2026).
 // A new site is one entry. watch lists the attributes whose change marks a reply as finished.
 export const SITES = {
   'claude.ai': {
-    replies: '[data-testid="assistant-message"][data-is-streaming="false"] :is(.standard-markdown, [data-cds="Prose"])',
+    replies: '[data-testid="assistant-message"][data-is-streaming="false"] .standard-markdown, ' +
+      '[data-perf-row-streaming="false"] [data-testid="assistant-message"] [data-cds="Prose"]',
     user: '[data-testid="user-message"]',
     composer: '.ProseMirror',
-    watch: ['data-is-streaming'],
+    watch: ['data-is-streaming', 'data-perf-row-streaming'],
   },
 };
 

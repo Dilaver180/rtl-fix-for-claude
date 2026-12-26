@@ -336,6 +336,17 @@ for (const ui of ['en', 'ru', 'ar', 'he']) {
     .observe(pm, { subtree: true, attributes: true, attributeFilter: ['dir'] });
   for (let k = 0; k < 10; k++) { pm.dispatchEvent(new w.Event('input', { bubbles: true })); await tick(5); }
   check("composer: a fight with the editor stays bounded", writes > 0 && writes <= 80, ` — ${writes}`);
+  // Code page: the parts of a long reply have no data-is-streaming; the transcript row tells what is finished.
+  const row = (s) => `<div data-perf-row-streaming="${s}"><div data-testid="assistant-message"><div data-cds="Prose"><p dir="ltr">React مكتبة لبناء واجهات المستخدم</p></div></div></div>`;
+  const talk = w.document.createElement('div');
+  talk.innerHTML = row(false) + row(true);
+  w.document.body.append(talk);
+  await tick(400);
+  const isFixed = k => !!talk.children[k].querySelector('[data-rtl-copy] p[dir="rtl"]');
+  check("Code page: a part of a long reply is fixed, one still streaming is not yet", isFixed(0) && !isFixed(1));
+  talk.children[1].setAttribute('data-perf-row-streaming', 'false');
+  await tick(400);
+  check("Code page: the part is fixed once it has finished streaming", isFixed(1));
   w.close(); await tick(400);   // the page script's own 300 ms timer runs while the globals are still here
   keys.forEach((k, i) => saved[i] ? Object.defineProperty(globalThis, k, saved[i]) : delete globalThis[k]);
 }
